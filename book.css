@@ -145,3 +145,11 @@ font-variant-numeric:tabular-nums;padding-top:3px}
 li.toc2 .t{font-weight:600;font-size:17px;color:var(--navy)}
 li.toc2 .s{font-family:var(--display);font-style:italic;color:var(--muted);font-size:14.5px}
 .lead{color:var(--muted);margin:0 0 6px}
+
+/* brand / home button */
+.hbar a.hhome.brand{display:inline-flex;align-items:center;gap:9px;background:none;box-shadow:none;
+ padding:2px 8px 2px 0;border-radius:0;color:var(--navy,#0B2545);font-family:var(--display,Georgia,serif);
+ font-size:16.5px;font-weight:700;letter-spacing:.01em}
+.hbar a.hhome.brand img{width:30px;height:30px;display:block;flex:none;border-radius:50%;background:#fff}
+.hbar a.hhome.brand:hover{background:none;opacity:.85}
+@media (max-width:420px){.hbar a.hhome.brand span{font-size:14.5px}}

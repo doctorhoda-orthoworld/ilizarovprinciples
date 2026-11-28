@@ -2,6 +2,10 @@
 <html lang="en">
 <head><meta name="robots" content="noindex, nofollow">
 <meta charset="utf-8">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ilizarov Principles &amp; Limb Reconstruction &middot; Shamsul Hoda</title><link rel="artifact-thumbnail" href="thumb.jpg">
 <meta name="description" content="An operative textbook of deformity correction and limb salvage by Shamsul Hoda, free to read online and released chapter by chapter.">
@@ -193,9 +197,24 @@ footer{border-top:1px solid var(--line);margin-top:46px;padding-top:22px;
   .nextlist li{grid-template-columns:62px 1fr;row-gap:3px}
   .nw{grid-column:2;text-align:left}
 }
+.hbar{position:sticky;top:0;z-index:50;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;
+ padding:8px 16px;margin:0 0 18px;background:var(--bg,#fff);border-bottom:1px solid var(--line,#dde3ea);
+ font-family:var(--body,system-ui,sans-serif);font-size:14px}
+.hbar a{text-decoration:none;color:var(--teal,#0b6e6e);font-weight:600;white-space:nowrap}
+.hbar .sp{flex:1}
+
+/* brand / home button */
+.hbar a.hhome.brand{display:inline-flex;align-items:center;gap:9px;background:none;box-shadow:none;
+ padding:2px 8px 2px 0;border-radius:0;color:var(--navy,#0B2545);font-family:var(--display,Georgia,serif);
+ font-size:16.5px;font-weight:700;letter-spacing:.01em}
+.hbar a.hhome.brand img{width:30px;height:30px;display:block;flex:none;border-radius:50%;background:#fff}
+.hbar a.hhome.brand:hover{background:none;opacity:.85}
+@media (max-width:420px){.hbar a.hhome.brand span{font-size:14.5px}}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Book", "name": "Ilizarov Principles & Limb Reconstruction", "alternativeHeadline": "An Operative Textbook of Deformity Correction and Limb Salvage", "url": "https://ilizarovprinciples.com/", "image": "https://ilizarovprinciples.com/og/cover.png", "inLanguage": "en", "isAccessibleForFree": true, "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/", "author": {"@type": "Person", "name": "Shamsul Hoda", "honorificPrefix": "Dr", "jobTitle": "Ilizarov and limb reconstruction surgeon", "sameAs": ["https://orcid.org/0009-0009-7148-4712", "https://www.drhoda.in/"]}, "about": ["Ilizarov method", "Limb lengthening", "Deformity correction", "Limb salvage", "Bone transport"]}</script>
 </head>
 <body>
+<div class="hbar"><a class="hhome brand" href="index.html" aria-label="Ilizarov Principles – home"><img src="logo.svg" alt="" width="30" height="30"><span>Ilizarov Principles</span></a><span class="sp"></span><a href="#contents">All chapters</a><a href="licence.html">Licence</a></div>
 <div class="wrap">
 
 <header class="mast">
