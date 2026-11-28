@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.drhoda.in/ilizarov-principles/sitemap.xml
