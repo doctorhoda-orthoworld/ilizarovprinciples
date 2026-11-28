@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chapter 47 &middot; Smart Fixators &middot; Ilizarov Principles &amp; Limb Reconstruction</title>
+<meta name="description" content="An external fixator is the only fracture device that stays outside the body, where it can be measured and adjusted throughout treatment. A smart fixator uses that access: sensors measure load or displacement, data are transmitted…">
+<link rel="canonical" href="https://www.drhoda.in/ilizarov-principles/chapters/047-smart-fixators/">
+<link rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/">
+<meta name="citation_title" content="Smart Fixators">
+<meta name="citation_author" content="Hoda, Shamsul">
+<meta name="citation_author_orcid" content="0009-0009-7148-4712">
+<meta name="citation_publication_date" content="2026/11">
+<meta name="citation_inbook_title" content="Ilizarov Principles &amp; Limb Reconstruction">
+<meta name="citation_public_url" content="https://www.drhoda.in/ilizarov-principles/chapters/047-smart-fixators/">
+<meta name="citation_fulltext_html_url" content="https://www.drhoda.in/ilizarov-principles/chapters/047-smart-fixators/">
+<meta name="DC.title" content="Smart Fixators">
+<meta name="DC.creator" content="Shamsul Hoda">
+<meta name="DC.date" content="2026-11">
+<meta name="DC.rights" content="CC BY-NC-ND 4.0">
+<meta property="og:title" content="Chapter 47 · Smart Fixators">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.drhoda.in/ilizarov-principles/chapters/047-smart-fixators/">
+<meta property="og:site_name" content="Ilizarov Principles &amp; Limb Reconstruction">
+<meta property="og:description" content="Sensors, load monitoring, remote adjustment and telemetry in external fixation">
+<meta property="og:image" content="https://www.drhoda.in/ilizarov-principles/og/ch047.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Chapter 47: Smart Fixators">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Chapter 47 · Smart Fixators">
+<meta name="twitter:image" content="https://www.drhoda.in/ilizarov-principles/og/ch047.png">
+<link rel="stylesheet" href="../../book.css">
+
+<style id="hoda-bar-css">
+.hbar{position:sticky;top:0;z-index:50;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;
+ padding:8px 16px;margin:0;background:var(--bg,#fff);border-bottom:1px solid var(--line,#dde3ea);
+ font-family:var(--body,system-ui,sans-serif);font-size:14px}
+.hbar a{text-decoration:none;color:var(--teal,#0b6e6e);font-weight:600;white-space:nowrap}
+.hbar .sp{flex:1}
+.hbar a.hhome{background:#f2c230;color:#0b2540;padding:6px 14px;border-radius:18px;font-weight:700;
+ box-shadow:0 1px 3px rgba(0,0,0,.25)}
+.hbar a.hhome:hover{background:#ffd24d}
+@media (prefers-color-scheme:dark){.hbar{background:var(--bg,#0f1b28)}}
+figure svg.fig{cursor:zoom-in}
+.zhint{display:block;font-size:12px;color:var(--faint,#7d8f9f);margin-top:2px}
+#zbox{position:fixed;inset:0;z-index:1000;background:rgba(10,20,30,.97);display:none;touch-action:none}
+#zbox.on{display:block}
+#zstage{position:absolute;inset:0;overflow:hidden}
+#zinner{position:absolute;left:0;top:0;transform-origin:0 0;background:#fff;border-radius:6px}
+#zinner svg{display:block;width:100%;height:auto}
+#zctl{position:absolute;right:12px;top:12px;display:flex;gap:8px;z-index:2}
+#zctl button{font:600 18px/1 system-ui,sans-serif;width:44px;height:44px;border-radius:22px;border:0;
+ background:#fff;color:#0b2540;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+#zcap{position:absolute;left:12px;right:12px;bottom:10px;color:#e7eef4;font:13px/1.4 system-ui,sans-serif;
+ max-height:22vh;overflow:auto}
+</style>
+</head><body>
+<div class="hbar"><a class="hhome" href="../../index.html">&#8962; Home</a><a href="../../index.html#contents">All chapters</a><span class="sp"></span><a href="../046-ortho-suv-deftfix-frames/index.html">&larr; Ch 46</a><a href="../047a-next-generation-motorised-hexapods/index.html">Ch 47A &rarr;</a></div>
+<div class="shell">
+<nav class="side"><div class="sidein">
+  <a class="home" href="../../index.html">Ilizarov Principles &amp; Limb Reconstruction</a>
+  <div class="sidech">Chapter 47</div>
+  <ol class="toc"><li><a href="#s-47.1"><span>47.1</span>Sensor-Enabled Fixation Concepts</a></li><li><a href="#s-47.2"><span>47.2</span>Load-Monitoring Smart Fixators</a></li><li><a href="#s-47.3"><span>47.3</span>Remote-Adjustable Systems</a></li><li><a href="#s-47.4"><span>47.4</span>Data Capture and Telemetry</a></li><li><a href="#s-47.5"><span>47.5</span>Current Commercial Availability</a></li><li><a href="#s-47.6"><span>47.6</span>Evidence Base and Future Directions</a></li></ol>
+  <a class="toprefs" href="#refs">References</a>
+</div></nav>
+<main class="read">
+<div class="crumb"><a href="../index.html">Chapters</a> &nbsp;&middot;&nbsp; VOLUME I · PART IV · APPARATUS, IMPLANTS &amp; INSTRUMENTATION</div>
+<header class="chead">
+  <div class="cn">CHAPTER 47</div>
+  <h1>Smart Fixators</h1>
+  <p class="sub">Sensors, load monitoring, remote adjustment and telemetry in external fixation</p>
+</header>
+<p class="epi">&ldquo;External fixation of fractures, unlike other forms of treatment, can provide an accurate and variable control of the mechanical conditions of the fracture.&rdquo;<span class="src">Harris, Kenwright and colleagues, Orthopedics, 1984</span></p>
+<section><h2>Abstract</h2><p class="abs">An external fixator is the only fracture device that stays outside the body, where it can be measured and adjusted throughout treatment. A smart fixator uses that access: sensors measure load or displacement, data are transmitted and interpreted, and the frame is adjusted — by the patient, the clinic or a motor. The idea is old: instrumented fixators measured fracture stiffness in the 1980s, and a threshold for frame removal was proposed in 1992. What is new is wireless transmission, load-share measurement built into hexapods, patient apps and motorised struts. This chapter describes the concepts, the evidence for stiffness-based removal, remote-adjustable systems, telemetry, what is commercially available, and what remains to be proven.</p></section>
+<section><h2>Learning Objectives</h2><ul><li>Define a smart fixator and the elements of the measure–interpret–adjust loop.</li><li>Explain how fracture and regenerate stiffness are measured through a frame, and the thresholds proposed.</li><li>Describe load-share measurement in hexapod frames.</li><li>Describe remote-adjustable and motorised systems.</li><li>Summarise telemetry and data capture, including privacy duties.</li><li>Judge the evidence and what is commercially available.</li></ul></section>
+<section id="s-47.1"><h2><span class="sn">47.1</span>Sensor-Enabled Fixation Concepts</h2><p>Every external fixator carries part of the load that the limb would otherwise carry through bone. As a fracture or regenerate stiffens, it takes more of that load and the frame less. Measuring the frame therefore measures the bone, without radiation and as often as wished. Harris, Kenwright and colleagues built a unilateral fixator with controllable axial movement and a strain-gauge transducer and used it to monitor fracture stiffness in routine clinics; Cunningham, Kenwright and Kershaw described strain-gauge measurement of fixator forces alongside vibration and ultrasound methods.</p>
+<figure id="fig-47-1"><svg class="fig" preserveAspectRatio="xMinYMin meet" viewBox="0 0 481.89 170.08" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip_sm_loop">
+		<rect x="0" y="0" width="481.8897637795276" height="170.07874015748033"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-170)" style="clip-path: url(#clip_sm_loop)">
+		<g transform="">
+			<rect x="0" y="0" width="481.8897637795276" height="170.07874015748033" style="stroke: none; stroke-linecap: butt; stroke-width: 0.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="195.9161709522638" y="155.90551181102364" style="font-family: Sans-Bold; font-size: 7.4px;fill: rgb(2%,10%,20%); stroke:none;" transform="translate(0,311) scale(1,-1)">Measure, interpret, adjust</text>
+			<rect x="17.007874015748033" y="90.70866141732284" width="136.06299212598427" height="34.01574803149606" rx="2.834645669291339" ry="2.834645669291339" style="stroke: rgb(23%,29%,36%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(95%,96%,97%); fill-rule: evenodd;"/>
+			<text x="35.23624507874016" y="105.53952755905513" style="font-family: Sans; font-size: 6.4px;fill: rgb(2%,10%,20%); stroke:none;" transform="translate(0,211) scale(1,-1)">Sensors: load, strain, displacement</text>
+			<rect x="243.77952755905514" y="90.70866141732284" width="136.06299212598427" height="34.01574803149606" rx="2.834645669291339" ry="2.834645669291339" style="stroke: rgb(23%,29%,36%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(95%,96%,97%); fill-rule: evenodd;"/>
+			<text x="285.1344611220473" y="105.53952755905513" style="font-family: Sans; font-size: 6.4px;fill: rgb(2%,10%,20%); stroke:none;" transform="translate(0,211) scale(1,-1)">Transmit and store</text>
+			<rect x="243.77952755905514" y="17.007874015748033" width="136.06299212598427" height="34.015748031496074" rx="2.834645669291339" ry="2.834645669291339" style="stroke: rgb(23%,29%,36%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(95%,96%,97%); fill-rule: evenodd;"/>
+			<text x="267.5219611220473" y="31.838740157480316" style="font-family: Sans; font-size: 6.4px;fill: rgb(2%,10%,20%); stroke:none;" transform="translate(0,63) scale(1,-1)">Interpret: software and clinician</text>
+			<rect x="17.007874015748033" y="17.007874015748033" width="136.06299212598427" height="34.015748031496074" rx="2.834645669291339" ry="2.834645669291339" style="stroke: rgb(23%,29%,36%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(95%,96%,97%); fill-rule: evenodd;"/>
+			<text x="43.06593257874016" y="31.838740157480316" style="font-family: Sans; font-size: 6.4px;fill: rgb(2%,10%,20%); stroke:none;" transform="translate(0,63) scale(1,-1)">Adjust: patient, clinic or motor</text>
+			<path d="M 153.070866,107.716535 L 243.779528,107.716535 Z" style="stroke: rgb(5%,48%,48%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<path d="M 243.779528,107.716535 L 239.412123,109.75309 Z" style="stroke: rgb(5%,48%,48%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<path d="M 243.779528,107.716535 L 239.412123,105.679981 Z" style="stroke: rgb(5%,48%,48%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<path d="M 311.811024,90.708661 L 311.811024,51.023622 Z" style="stroke: rgb(5%,48%,48%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<path d="M 311.811024,51.023622 L 313.847578,55.391027 Z" style="stroke: rgb(5%,48%,48%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<path d="M 311.811024,51.023622 L 309.774469,55.391027 Z" style="stroke: rgb(5%,48%,48%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<path d="M 243.779528,34.015748 L 153.070866,34.015748 Z" style="stroke: rgb(5%,48%,48%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<path d="M 153.070866,34.015748 L 157.438271,31.979194 Z" style="stroke: rgb(5%,48%,48%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<path d="M 153.070866,34.015748 L 157.438271,36.052302 Z" style="stroke: rgb(5%,48%,48%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<path d="M 85.03937,51.023622 L 85.03937,90.708661 Z" style="stroke: rgb(5%,48%,48%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<path d="M 85.03937,90.708661 L 83.002816,86.341257 Z" style="stroke: rgb(5%,48%,48%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<path d="M 85.03937,90.708661 L 87.075924,86.341257 Z" style="stroke: rgb(5%,48%,48%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<text x="182.4440445066437" y="70.86614173228347" style="font-family: Sans-Bold; font-size: 5.4px;fill: rgb(2%,10%,20%); stroke:none;" transform="translate(0,141) scale(1,-1)">frame + limb</text>
+		</g>
+	</g>
+</svg><figcaption><b>Figure 47.1</b> &nbsp;The smart-fixator loop. Sensors on the frame measure load, strain or displacement; the data are transmitted and interpreted, against thresholds, by software and the clinician; the frame is then adjusted — by the patient, the clinic or a motor. Most current systems close only part of this loop: they measure, or they adjust, but rarely both automatically.<span class="fsrc">Original schematic.</span></figcaption></figure>
+<p>A smart fixator closes some or all of a loop (Figure 47.1): sensors measure load, strain or displacement; data are transmitted and stored; software and the clinician interpret them against thresholds; and the frame is adjusted. Bizzoca and colleagues described smart plates, nails and external fixators under development as a way to assess healing mechanically and reduce radiographic exposure (Table 47.1).</p>
+<p class="tcap"><b>Table 47.1</b> &nbsp;Elements of a smart fixator</p>
+<div class="tw"><table><thead><tr>
+<th>Element</th>
+<th>Examples</th>
+<th>Purpose</th>
+</tr></thead><tbody>
+<tr><td>Sensors</td><td>Strain gauges, load cells, capacitive displacement sensors</td><td>Measure load on frame or pin movement</td></tr>
+<tr><td>Transmission</td><td>Cable, wireless link</td><td>Move data to computer or clinic</td></tr>
+<tr><td>Interpretation</td><td>Stiffness, load-share ratio, thresholds</td><td>Decide on loading or removal</td></tr>
+<tr><td>Adjustment</td><td>Patient, clinic, motorised strut</td><td>Change length, angle or stiffness</td></tr>
+<tr><td>Record</td><td>App, cloud database</td><td>Track compliance and progress</td></tr>
+</tbody></table></div>
+<p class="tnote">Most current systems close only part of the loop.</p></section>
+<section id="s-47.2"><h2><span class="sn">47.2</span>Load-Monitoring Smart Fixators</h2><figure id="fig-47-2"><svg class="fig" preserveAspectRatio="xMinYMin meet" viewBox="0 0 481.89 164.41" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip_sm_stiffness">
+		<rect x="0" y="0" width="481.8897637795276" height="164.40944881889766"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-164)" style="clip-path: url(#clip_sm_stiffness)">
+		<g transform="">
+			<rect x="0" y="0" width="481.8897637795276" height="164.40944881889766" style="stroke: none; stroke-linecap: butt; stroke-width: 0.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="164.0452236866388" y="150.23622047244095" style="font-family: Sans-Bold; font-size: 7.4px;fill: rgb(2%,10%,20%); stroke:none;" transform="translate(0,300) scale(1,-1)">Stiffness over time and a removal threshold</text>
+			<path d="M 56.692913,28.346457 L 453.543307,28.346457 Z" style="stroke: rgb(23%,29%,36%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<path d="M 56.692913,28.346457 L 56.692913,130.393701 Z" style="stroke: rgb(23%,29%,36%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<polyline points="56.69291 28.34646, 66.61417 28.70763, 76.53543 29.09887, 86.45669 29.52271, 96.37795 29.98185, 106.2992 30.47922, 116.2205 31.01802, 126.1417 31.6017, 136.063 32.23399, 145.9843 32.91894, 155.9055 33.66093, 165.8268 34.46473, 175.748 35.33547, 185.6693 36.27873, 195.5906 37.30056, 205.5118 38.40749, 215.4331 39.60661, 225.3543 40.90561, 235.2756 42.31279, 245.1969 43.83717, 255.1181 45.48852, 265.0394 47.2774, 274.9606 49.21527, 284.8819 51.31454, 294.8031 53.58865, 304.7244 56.05217, 314.6457 58.72087, 324.5669 61.61183, 334.4882 64.74358, 344.4094 68.13615, 354.3307 71.81129, 364.252 75.79252, 374.1732 80.10533, 384.0945 84.77734, 394.0157 89.83848, 403.937 95.32113, 413.8583 101.2604, 423.7795 107.6944, 433.7008 114.6642, 443.622 122.2145, 453.5433 130.3937" style="stroke: rgb(5%,48%,48%); stroke-linecap: butt; stroke-width: 1.2; fill: None; fill-rule: evenodd;"/>
+			<path d="M 56.692913,84.472441 L 453.543307,84.472441 Z" style="stroke: rgb(75%,33%,29%); stroke-linecap: butt; stroke-width: 0.7; stroke-dasharray: 1.4, 1.0;"/>
+			<text x="62.36220472440945" y="88.7244094488189" style="font-family: Sans; font-size: 4.6px;fill: rgb(75%,33%,29%); stroke:none;" transform="translate(0,177) scale(1,-1)">removal threshold (15 N·m per degree)</text>
+			<text x="237.0954539862205" y="11.338582677165356" style="font-family: Sans; font-size: 4.6px;fill: rgb(23%,29%,36%); stroke:none;" transform="translate(0,22) scale(1,-1)">time after fracture</text>
+			<text x="11.338582677165356" y="124.7244094488189" style="font-family: Sans; font-size: 4.6px;fill: rgb(23%,29%,36%); stroke:none;" transform="translate(0,249) scale(1,-1)">stiffness</text>
+		</g>
+	</g>
+</svg><figcaption><b>Figure 47.2</b> &nbsp;Fracture stiffness rises roughly exponentially with time. Richardson, Kenwright and Cunningham found that the logarithm of bending stiffness rose linearly with time after tibial fracture and proposed 15 N·m per degree as the threshold at which an external fixator could be removed and functional loading begun. Ogrodnik and Thomas proposed a simpler clinical criterion of no more than 1° of bending.<span class="fsrc">Original schematic; the curve is illustrative, the threshold is that proposed by Richardson and colleagues (1992).</span></figcaption></figure>
+<p>The longest-studied use is deciding when to remove the frame. Richardson, Kenwright and Cunningham reviewed fracture stiffness in tibial fractures treated with external fixation, found that the logarithm of bending stiffness rose linearly with time — stiffness increasing exponentially — and proposed 15 N·m per degree as the threshold for removing the fixator and allowing functional loading (Figure 47.2). Ogrodnik and Thomas proposed a simpler clinical criterion of no more than 1° of bending, tested in 60 patients against the 15 N·m per degree rule, for both monolateral and Ilizarov frames. Hente and colleagues developed a device that measured actual bending stiffness accurately even with mild pin loosening.</p>
+<p>Stiffness is not strength. Chehade and colleagues found in sheep that stiffness and strength correlated early in healing but not in the later phase that includes clinical union, and that measurements at higher loads reflected strength better. In lengthening, Chotel and colleagues related regenerate bending stiffness in children to bone mineral content and proposed 75% of the contralateral value as the point to consider safe removal, after four femoral fractures followed fixator removal in their series. Load-share measurement has entered hexapod practice: Liu and colleagues measured the axial load-share ratio of Taylor frames with a hexapod module that took 14.8 minutes to install against 81.3 with the traditional method, removing frames when the ratio fell below 10% and agreed with clinical and radiological union; Fu and colleagues proposed a dynamic load-share ratio of about 15.6% as a reference, with no refractures in 36 patients (Figure 47.3; Table 47.2).</p>
+<figure id="fig-47-3"><svg class="fig" preserveAspectRatio="xMinYMin meet" viewBox="0 0 481.89 124.72" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip_sm_loadshare">
+		<rect x="0" y="0" width="481.8897637795276" height="124.7244094488189"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-124)" style="clip-path: url(#clip_sm_loadshare)">
+		<g transform="">
+			<rect x="0" y="0" width="481.8897637795276" height="124.7244094488189" style="stroke: none; stroke-linecap: butt; stroke-width: 0.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="178.6501064991388" y="110.55118110236222" style="font-family: Sans-Bold; font-size: 7.4px;fill: rgb(2%,10%,20%); stroke:none;" transform="translate(0,221) scale(1,-1)">Measurement set-up time (minutes)</text>
+			<text x="100.32115065206693" y="70.2992125984252" style="font-family: Sans; font-size: 5.0px;fill: rgb(13%,18%,24%); stroke:none;" transform="translate(0,140) scale(1,-1)">Traditional method</text>
+			<rect x="147.40157480314963" y="55.559055118110244" width="283.46456692913387" height="35.1496062992126" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(95%,96%,97%); fill-rule: evenodd;"/>
+			<rect x="147.40157480314963" y="55.559055118110244" width="256.06299212598424" height="35.1496062992126" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(4%,14%,27%); fill-rule: evenodd;"/>
+			<text x="407.43307086614175" y="70.2992125984252" style="font-family: Sans; font-size: 5.0px;fill: rgb(23%,29%,36%); stroke:none;" transform="translate(0,140) scale(1,-1)">81.3</text>
+			<text x="103.92954908956693" y="31.748031496062993" style="font-family: Sans; font-size: 5.0px;fill: rgb(13%,18%,24%); stroke:none;" transform="translate(0,63) scale(1,-1)">Hexapod module</text>
+			<rect x="147.40157480314963" y="17.00787401574803" width="283.46456692913387" height="35.1496062992126" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(95%,96%,97%); fill-rule: evenodd;"/>
+			<rect x="147.40157480314963" y="17.00787401574803" width="46.61417322834646" height="35.1496062992126" style="stroke: none; stroke-linecap: butt; stroke-width: 0; fill: rgb(4%,14%,27%); fill-rule: evenodd;"/>
+			<text x="197.98425196850397" y="31.748031496062993" style="font-family: Sans; font-size: 5.0px;fill: rgb(23%,29%,36%); stroke:none;" transform="translate(0,63) scale(1,-1)">14.8</text>
+			<path d="M 147.401575,17.007874 L 147.401575,90.708661 Z" style="stroke: rgb(83%,87%,89%); stroke-linecap: butt; stroke-width: 0.5;"/>
+		</g>
+	</g>
+</svg><figcaption><b>Figure 47.3</b> &nbsp;Load-share measurement with a hexapod system. Liu and colleagues measured the axial load-share ratio of Taylor frames in tibial fractures with a hexapod measurement module: installation took 14.8 against 81.3 minutes with the traditional method, and fixators were removed when the ratio fell below 10% and agreed with clinical and radiological union. Fu and colleagues proposed a dynamic load-share ratio of about 15.6% as a reference for safe removal; none of their 36 patients refractured.<span class="fsrc">Original chart from values reported by Liu and colleagues (2024).</span></figcaption></figure>
+<p class="tcap"><b>Table 47.2</b> &nbsp;Stiffness and load-share criteria</p>
+<div class="tw"><table><thead><tr>
+<th>Study</th>
+<th>Criterion</th>
+<th>Note</th>
+</tr></thead><tbody>
+<tr><td>Richardson et al. 1992</td><td>Bending stiffness 15 N·m/°</td><td>Tibial fractures; exponential rise</td></tr>
+<tr><td>Ogrodnik &amp; Thomas 2019</td><td>Maximum 1° bending</td><td>60 patients; monolateral and Ilizarov</td></tr>
+<tr><td>Chehade et al. 1997</td><td>Stiffness vs strength</td><td>Correlation lost in late healing</td></tr>
+<tr><td>Chotel et al. 2008</td><td>75% of contralateral stiffness/BMC</td><td>Children&#x27;s lengthening</td></tr>
+<tr><td>Liu et al. 2024</td><td>Axial load-share below 10%</td><td>Hexapod module; quick set-up</td></tr>
+<tr><td>Fu et al. 2025</td><td>Dynamic load-share about 15.6%</td><td>No refractures in 36 patients</td></tr>
+</tbody></table></div>
+<p class="tnote">All criteria were used alongside, not instead of, clinical and radiological assessment.</p></section>
+<section id="s-47.3"><h2><span class="sn">47.3</span>Remote-Adjustable Systems</h2><p>A remote-adjustable fixator moves without the patient turning a nut. The Kurgan autodistractor delivered 1 mm a day in 60 cycles continuously (Chapter 43). Among hexapods, the Maxframe Autostrut, as described in the 2023 review, offers fully automated strut adjustment up to 20 times a day, with selectable operating hours, and was available only in the United States at that time. Internal lengthening nails driven by external magnets are remote-adjustable by design, but are outside the scope of this chapter.</p>
+<p>Automation removes counting errors and allows many small steps, which Ilizarov&#x27;s experiments favoured (Chapter 43). It adds cost, a power supply, and a new failure mode — a motor that stops or runs when it should not — and therefore needs monitoring and a plan for failure (Table 47.3).</p>
+<p class="tcap"><b>Table 47.3</b> &nbsp;Remote-adjustable systems</p>
+<div class="tw"><table><thead><tr>
+<th>System</th>
+<th>Function</th>
+<th>Status</th>
+</tr></thead><tbody>
+<tr><td>Kurgan autodistractor</td><td>Continuous distraction, 1 mm in 60 cycles</td><td>Clinical series (Shetsov and Popkov 2002)</td></tr>
+<tr><td>Maxframe Autostrut</td><td>Automated hexapod struts, up to 20 adjustments a day</td><td>Commercial; United States only (2023)</td></tr>
+<tr><td>Magnetic internal nails</td><td>Remote lengthening inside the bone</td><td>Commercial; covered elsewhere</td></tr>
+</tbody></table></div>
+<p class="tnote">Availability changes; confirm with suppliers.</p></section>
+<section id="s-47.4"><h2><span class="sn">47.4</span>Data Capture and Telemetry</h2><p>Telemetry sends sensor data from the frame to a computer or clinic. Blázquez-Carmona and colleagues built a versatile instrumented external fixator with wireless acquisition and real-time display, estimated callus stiffness with errors below 6.7% in vitro, and used it during lengthening of a sheep metatarsus. Sorriento and colleagues developed a capacitive device to measure relative pin displacement in external fixators as a longitudinal measure of implant stability and callus stiffness. In rats, Wehner and colleagues used strain gauges during gait to recalculate callus stiffness and delimit the phases of healing.</p>
+<p>Patient-facing data are already routine. Hexapod platforms provide prescriptions to patients&#x27; phones, reminders for strut adjustment and pin-site care, and records of completed tasks (Chapter 44). Such systems collect health data, and in India their use falls under the Digital Personal Data Protection Act and its 2025 Rules (Chapter 35): consent, purpose limitation and security apply to frame data as to any other clinical record (Table 47.4).</p>
+<p class="tcap"><b>Table 47.4</b> &nbsp;Data capture</p>
+<div class="tw"><table><thead><tr>
+<th>Data</th>
+<th>Source</th>
+<th>Use</th>
+</tr></thead><tbody>
+<tr><td>Frame load or strain</td><td>Strain gauges, load cells</td><td>Stiffness; load share; removal decision</td></tr>
+<tr><td>Pin displacement</td><td>Capacitive sensors</td><td>Implant stability; callus stiffness</td></tr>
+<tr><td>Adjustment log</td><td>App, motor controller</td><td>Compliance; error detection</td></tr>
+<tr><td>Pin-site care log</td><td>App</td><td>Infection prevention</td></tr>
+<tr><td>Images and plans</td><td>Hexapod software</td><td>Correction and residual programs</td></tr>
+</tbody></table></div>
+<p class="tnote">Treat all frame data as clinical records under data-protection law.</p></section>
+<section id="s-47.5"><h2><span class="sn">47.5</span>Current Commercial Availability</h2><figure id="fig-47-4"><svg class="fig" preserveAspectRatio="xMinYMin meet" viewBox="0 0 481.89 141.73" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip_sm_maturity">
+		<rect x="0" y="0" width="481.8897637795276" height="141.73228346456693"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-141)" style="clip-path: url(#clip_sm_maturity)">
+		<g transform="">
+			<rect x="0" y="0" width="481.8897637795276" height="141.73228346456693" style="stroke: none; stroke-linecap: butt; stroke-width: 0.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="197.5656338428888" y="127.55905511811025" style="font-family: Sans-Bold; font-size: 7.4px;fill: rgb(2%,10%,20%); stroke:none;" transform="translate(0,255) scale(1,-1)">From laboratory to clinic</text>
+			<rect x="11.338582677165356" y="51.0236220472441" width="110.55118110236222" height="45.35433070866142" rx="2.834645669291339" ry="2.834645669291339" style="stroke: rgb(4%,14%,27%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="35.31104822834646" y="75.6340157480315" style="font-family: Sans; font-size: 6.4px;fill: rgb(2%,10%,20%); stroke:none;" transform="translate(0,151) scale(1,-1)">Instrumented stiffness</text>
+			<text x="47.05011072834645" y="67.41354330708663" style="font-family: Sans; font-size: 6.4px;fill: rgb(2%,10%,20%); stroke:none;" transform="translate(0,134) scale(1,-1)">measurement</text>
+			<text x="43.50128260334645" y="34.01574803149607" style="font-family: Sans; font-size: 4.4px;fill: rgb(4%,14%,27%); stroke:none;" transform="translate(0,68) scale(1,-1)">clinical use since 1980s</text>
+			<rect x="128.9763779527559" y="51.0236220472441" width="110.55118110236222" height="45.35433070866142" rx="2.834645669291339" ry="2.834645669291339" style="stroke: rgb(23%,29%,36%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="137.12384350393702" y="71.52377952755906" style="font-family: Sans; font-size: 6.4px;fill: rgb(2%,10%,20%); stroke:none;" transform="translate(0,143) scale(1,-1)">Wireless and load-share systems</text>
+			<text x="168.47921459768705" y="34.01574803149607" style="font-family: Sans; font-size: 4.4px;fill: rgb(23%,29%,36%); stroke:none;" transform="translate(0,68) scale(1,-1)">clinical research</text>
+			<rect x="246.6141732283465" y="51.0236220472441" width="110.55118110236225" height="45.35433070866142" rx="2.834645669291339" ry="2.834645669291339" style="stroke: rgb(5%,48%,48%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="259.5585137795276" y="71.52377952755906" style="font-family: Sans; font-size: 6.4px;fill: rgb(2%,10%,20%); stroke:none;" transform="translate(0,143) scale(1,-1)">Patient apps; motorised struts</text>
+			<text x="274.7528497170276" y="34.01574803149607" style="font-family: Sans; font-size: 4.4px;fill: rgb(5%,48%,48%); stroke:none;" transform="translate(0,68) scale(1,-1)">commercial (some markets)</text>
+			<rect x="364.25196850393706" y="51.0236220472441" width="110.5511811023622" height="45.35433070866142" rx="2.834645669291339" ry="2.834645669291339" style="stroke: rgb(75%,33%,29%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="373.63849655511814" y="71.52377952755906" style="font-family: Sans; font-size: 6.4px;fill: rgb(2%,10%,20%); stroke:none;" transform="translate(0,143) scale(1,-1)">Closed-loop self-adjusting frame</text>
+			<text x="406.19757858636814" y="34.01574803149607" style="font-family: Sans; font-size: 4.4px;fill: rgb(75%,33%,29%); stroke:none;" transform="translate(0,68) scale(1,-1)">research goal</text>
+			<path d="M 17.007874,17.007874 L 464.88189,17.007874 Z" style="stroke: rgb(23%,29%,36%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<path d="M 464.88189,17.007874 L 460.514485,19.044428 Z" style="stroke: rgb(23%,29%,36%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<path d="M 464.88189,17.007874 L 460.514485,14.97132 Z" style="stroke: rgb(23%,29%,36%); stroke-linecap: butt; stroke-width: 0.6;"/>
+		</g>
+	</g>
+</svg><figcaption><b>Figure 47.4</b> &nbsp;How far smart fixation has reached. Measuring fracture stiffness with instrumented frames has been done since the 1980s; wireless and load-share systems are in clinical research; patient apps and motorised struts are available commercially; a frame that measures and adjusts itself automatically remains a research goal.<span class="fsrc">Original schematic synthesised from the cited studies and the 2023 hexapod review.</span></figcaption></figure>
+<p>Smart fixation has advanced unevenly (Figure 47.4). Instrumented stiffness measurement has clinical history but is not built into common commercial frames. Wireless and load-share systems are in clinical research, mostly in single centres. Patient apps and motorised struts are commercial in some markets. A frame that measures its own load and adjusts itself without human input remains a research goal. In India, none of these smart features was found in published descriptions of locally made frames; the practical smart tools available are hexapod software and simple digital records (Table 47.5).</p>
+<p class="tcap"><b>Table 47.5</b> &nbsp;What is available</p>
+<div class="tw"><table><thead><tr>
+<th>Feature</th>
+<th>Status</th>
+<th>Comment</th>
+</tr></thead><tbody>
+<tr><td>Hexapod software and patient schedule</td><td>Commercial, widely</td><td>Including Indian DeftFix (Chapter 46)</td></tr>
+<tr><td>Patient apps with reminders</td><td>Commercial, several platforms</td><td>Smartphone and data access needed</td></tr>
+<tr><td>Motorised struts</td><td>Commercial, limited markets</td><td>Maxframe Autostrut (US, 2023)</td></tr>
+<tr><td>Load-share measurement module</td><td>Clinical research</td><td>Liu 2024; Fu 2025</td></tr>
+<tr><td>Wireless instrumented frame</td><td>Experimental</td><td>Blázquez-Carmona 2020</td></tr>
+<tr><td>Closed-loop self-adjusting frame</td><td>Not available</td><td>Research goal</td></tr>
+</tbody></table></div>
+<p class="tnote">As found in the cited literature and the 2023 review, November 2026.</p></section>
+<section id="s-47.6"><h2><span class="sn">47.6</span>Evidence Base and Future Directions</h2><p>The evidence that measuring the frame helps patients is modest. Stiffness thresholds were derived from case series and tested against clinical judgement; stiffness does not always reflect strength; and load-share studies are recent, single-centre and without randomisation. None has shown that measurement-guided removal reduces refracture compared with good clinical and radiological judgement, though both load-share studies reported no refractures in their measured groups. For automation, the clinical case rests on Kurgan&#x27;s experience and on the reduction of counting errors.</p>
+<p>The future is likely to combine three things: cheap sensors built into struts or clamps; software that reads both the radiograph and the frame; and remote review, so that a surgeon can see how a frame is loaded and adjusted between visits. For Indian practice, where follow-up visits are long journeys for many patients, remote monitoring of frame data and adherence could matter more than automation itself.</p>
+<aside class="box teal"><h4>USING SMART TOOLS NOW</h4><ul><li>Use hexapod software and patient schedules where available.</li><li>Keep a simple adjustment chart (Chapter 43) and check it at every visit.</li><li>Use clinical stress tests and radiographs to decide on removal; stiffness thresholds can support, not replace, judgement.</li><li>Protect patient data collected through apps and cloud software.</li><li>Audit outcomes; evidence for smart features is still thin.</li></ul></aside></section>
+<aside class="box teal"><h4>CLINICAL PEARLS</h4><ul><li>The frame measures the bone: as the bone stiffens, the frame unloads.</li><li>15 N·m per degree and 1° of bending are proposed removal criteria for tibial fractures.</li><li>Stiffness is not strength late in healing.</li><li>Load-share ratio is an emerging hexapod measure.</li><li>Motorised struts remove counting errors but add failure modes.</li><li>Frame data are clinical records; protect them.</li><li>Measurement supports, but does not replace, clinical judgement.</li></ul></aside>
+<aside class="box rose"><h4>PITFALLS AND HOW TO AVOID THEM</h4><ul><li>Removing a frame on a single number.</li><li>Assuming stiffness equals strength.</li><li>Ignoring pin loosening when measuring stiffness.</li><li>No backup plan when a motor fails.</li><li>Collecting patient data without consent or security.</li><li>Over-promising smart features to patients.</li></ul></aside>
+<section><h2>Decision Algorithm</h2>
+<p class="tnote">Using measurement to support frame removal.</p>
+<ol class="alg">
+<li><b>Clinical</b><span>Pain-free loading; no movement on stress.</span></li>
+<li><b>Radiological</b><span>Bridging cortices or corticated regenerate.</span></li>
+<li><b>Measure</b><span>Stiffness or load share if available.</span></li>
+<li><b>Compare</b><span>Against a validated threshold.</span></li>
+<li><b>Dynamise</b><span>Test under load before removal (Chapter 18).</span></li>
+<li><b>Remove</b><span>When all agree.</span></li>
+<li><b>Protect</b><span>Brace or cast if doubt remains.</span></li>
+</ol></section>
+<section><h2>Smart Fixation Checklist</h2>
+<p>Before using measurement or automation in a frame.</p>
+<h3>Measurement</h3><ul class="chk"><li>Method validated for this frame and bone</li><li>Pins and wires secure before measuring</li><li>Threshold used with clinical and radiological signs</li></ul>
+<h3>Automation</h3><ul class="chk"><li>Device tested; schedule checked</li><li>Backup plan for motor failure</li><li>Patient taught what to watch for</li></ul>
+<h3>Data</h3><ul class="chk"><li>Consent recorded</li><li>Data secured and access limited</li><li>Results audited</li></ul>
+</section>
+<section><h2>Frequently Asked Questions</h2>
+<details><summary>What makes a fixator smart?</summary><p>Sensors, data transmission, interpretation and adjustment; most systems include only some of these.</p></details>
+<details><summary>Is there a stiffness number for frame removal?</summary><p>Richardson proposed 15 N·m per degree for tibial fractures; Ogrodnik proposed no more than 1° of bending.</p></details>
+<details><summary>Can I rely on stiffness alone?</summary><p>No; stiffness and strength diverge late in healing (Chehade). Use it with clinical and radiological signs.</p></details>
+<details><summary>Are motorised frames available?</summary><p>Motorised hexapod struts are commercial in limited markets; the Kurgan autodistractor has clinical history.</p></details>
+<details><summary>Are there smart frames in India?</summary><p>Hexapod software, including DeftFix, and patient schedules; sensor-based frames were not found in published Indian descriptions.</p></details>
+<details><summary>What about data protection?</summary><p>Frame data are health data; consent and security under the DPDP Act apply.</p></details>
+</section>
+<section><h2>Self-Assessment</h2><p class="tnote">Single best answer. Reveal the answer under each question.</p>
+<div class="mcq"><p class="mq">1. As a fracture heals in an external fixator, the load carried by the frame:</p><ol type="A"><li>Rises</li><li>Falls</li><li>Stays constant</li><li>Becomes zero immediately</li><li>Is unmeasurable</li></ol><details><summary>Answer</summary><p><b>B</b> &mdash; The bone takes more load as it stiffens.</p></details></div>
+<div class="mcq"><p class="mq">2. Richardson and colleagues proposed a removal threshold of bending stiffness of:</p><ol type="A"><li>1.5 N·m/°</li><li>15 N·m/°</li><li>150 N·m/°</li><li>5 N·m/°</li><li>50 N·m/°</li></ol><details><summary>Answer</summary><p><b>B</b> &mdash; For tibial fractures.</p></details></div>
+<div class="mcq"><p class="mq">3. Ogrodnik and Thomas proposed a removal criterion of:</p><ol type="A"><li>No more than 1° of bending</li><li>10° of bending</li><li>Any pain</li><li>Six months</li><li>100% load share</li></ol><details><summary>Answer</summary><p><b>A</b> &mdash; Tested in 60 patients.</p></details></div>
+<div class="mcq"><p class="mq">4. Chehade and colleagues found that stiffness and strength:</p><ol type="A"><li>Always correlate</li><li>Correlate early but not in the late phase of healing</li><li>Never correlate</li><li>Are identical</li><li>Fall together</li></ol><details><summary>Answer</summary><p><b>B</b> &mdash; Stiffness is load-dependent.</p></details></div>
+<div class="mcq"><p class="mq">5. Liu and colleagues removed Taylor frames when the axial load-share ratio fell below:</p><ol type="A"><li>50%</li><li>25%</li><li>10%</li><li>1%</li><li>75%</li></ol><details><summary>Answer</summary><p><b>C</b> &mdash; Together with clinical and radiological union.</p></details></div>
+<div class="mcq"><p class="mq">6. Fu and colleagues proposed a dynamic load-share reference of about:</p><ol type="A"><li>5%</li><li>15.6%</li><li>40%</li><li>60%</li><li>90%</li></ol><details><summary>Answer</summary><p><b>B</b> &mdash; No refractures in 36 patients.</p></details></div>
+<div class="mcq"><p class="mq">7. The Maxframe Autostrut, as described in 2023, allows:</p><ol type="A"><li>Manual adjustment only</li><li>Automated strut adjustment up to 20 times a day</li><li>Wireless stiffness measurement</li><li>Pin-site cleaning</li><li>Bone lengthening inside the nail</li></ol><details><summary>Answer</summary><p><b>B</b> &mdash; US only at that time.</p></details></div>
+<div class="mcq"><p class="mq">8. Chotel and colleagues proposed considering frame removal after lengthening in children at about:</p><ol type="A"><li>25% of contralateral stiffness</li><li>50%</li><li>75%</li><li>100%</li><li>150%</li></ol><details><summary>Answer</summary><p><b>C</b> &mdash; Related to bone mineral content.</p></details></div>
+<div class="mcq"><p class="mq">9. A key new failure mode introduced by motorised struts is:</p><ol type="A"><li>Pin infection</li><li>A motor that stops or runs wrongly</li><li>Wire breakage</li><li>Ring breakage</li><li>Counting errors</li></ol><details><summary>Answer</summary><p><b>B</b> &mdash; Monitoring and a backup plan are needed.</p></details></div>
+<div class="mcq"><p class="mq">10. In India, frame data collected by apps fall under:</p><ol type="A"><li>No regulation</li><li>The DPDP Act and Rules</li><li>Only hospital policy</li><li>Manufacturer terms only</li><li>Insurance rules only</li></ol><details><summary>Answer</summary><p><b>B</b> &mdash; Consent, purpose limitation and security apply.</p></details></div>
+</section>
+<section><h2>Evidence Update</h2>
+<p class="tnote">Evidence on smart fixation comes from instrumented-frame studies since the 1980s, animal work, recent load-share studies in hexapod frames and engineering prototypes.</p>
+<p>Stiffness measurement. Instrumented fixators (Harris 1984; Cunningham 1990); removal threshold (Richardson 1992); bending criterion (Ogrodnik 2019); measurement device (Hente 2003); stiffness versus strength (Chehade 1997); children&#x27;s lengthening (Chotel 2008).</p>
+<p>Load share. Hexapod module (Liu 2024); dynamic load share (Fu 2025).</p>
+<p>Telemetry. Wireless platform (Blázquez-Carmona 2020); capacitive sensors (Sorriento 2021); healing phases in rats (Wehner 2014); review (Bizzoca 2023).</p>
+<p>Automation. Kurgan autodistraction (Shetsov and Popkov 2002); hexapod platforms (Iobst 2023).</p>
+</section>
+<section><h2>Future Perspectives</h2><ul><li>Low-cost sensor struts for routine monitoring.</li><li>Trials of measurement-guided frame removal.</li><li>Remote monitoring for patients far from the clinic.</li></ul></section>
+<aside class="box gold"><h4>KEY MESSAGES</h4><ul><li>A smart fixator measures, interprets and adjusts; most close only part of the loop.</li><li>Stiffness-based removal criteria exist but rest on modest evidence.</li><li>Load-share measurement is entering hexapod practice.</li><li>Motorised struts are commercial in limited markets.</li><li>In India, the practical smart tools now are software, schedules and records.</li></ul></aside>
+<section id="refs"><h2>References</h2>
+<p class="tnote">Vancouver style. 15 references. Every journal article was matched on PubMed in November 2026 for title, authors, volume and pages. Commercial availability is as described in the 2023 review and may have changed.</p>
+<ol class="refs"><li>Lobst C, Ferreira N, Kold S. A review and comparison of hexapod external fixators. J Pediatr Soc North Am. 2023;5(1):627. doi:10.55275/JPOSNA-2023-627</li><li>Shetsov VI, Popkov AV. Limb lengthening in automatic mode. Ortop Traumatol Rehabil. 2002;4(4):403-12.</li><li>Harris JD, Kenwright J, Evans M, Tanner KE, Gwillim J. Control of movement and fracture stiffness monitoring with external fixation. Orthopedics. 1984;7(3):485-90. doi:10.3928/0147-7447-19840301-15</li><li>Cunningham JL, Kenwright J, Kershaw CJ. Biomechanical measurement of fracture healing. J Med Eng Technol. 1990;14(3):92-101. doi:10.3109/03091909009015420</li><li>Richardson JB, Kenwright J, Cunningham JL. Fracture stiffness measurement in the assessment and management of tibial fractures. Clin Biomech (Bristol). 1992;7(2):75-9. doi:10.1016/0268-0033(92)90018-Y</li><li>Chehade MJ, Pohl AP, Pearcy MJ, Nawana N. Clinical implications of stiffness and strength changes in fracture healing. J Bone Joint Surg Br. 1997;79(1):9-12. doi:10.1302/0301-620x.79b1.6324</li><li>Hente R, Cordey J, Perren SM. In vivo measurement of bending stiffness in fracture healing. Biomed Eng Online. 2003;2:8. doi:10.1186/1475-925X-2-8</li><li>Chotel F, Braillon P, Sailhan F, Gadeyne S, Gellon JO, Panczer G, et al. Bone stiffness in children: part II. Objectives criteria for children to assess healing during leg lengthening. J Pediatr Orthop. 2008;28(5):538-43. doi:10.1097/BPO.0b013e31817bb82e</li><li>Ogrodnik PJ, Thomas PB. A practical, quantitative, fracture healing endpoint assessment criterion for tibial fractures treated with external fixation. Proc Inst Mech Eng H. 2019;233(5):497-505. doi:10.1177/0954411919835453</li><li>Liu S, Lu L, Chen T, Liu Y, Wei D, Miao J, et al. In vivo axial load-share ratio measurement using a novel hexapod system for safe external fixator removal. BMC Musculoskelet Disord. 2024;25(1):353. doi:10.1186/s12891-024-07440-y</li><li>Fu X, Liu S, Wang N, Ji Y, Lu L, Chen T, et al. Measurement of the dynamic axial load-share ratio in vivo could indicate sufficient callus healing in external fixators. BMC Musculoskelet Disord. 2025;26(1):139. doi:10.1186/s12891-025-08353-0</li><li>Blázquez-Carmona P, Sanchez-Raya M, Mora-Macías J, Gómez-Galán JA, Domínguez J, Reina-Romo E. Real-time wireless platform for in vivo monitoring of bone regeneration. Sensors (Basel). 2020;20(16):4591. doi:10.3390/s20164591</li><li>Sorriento A, Chiurazzi M, Fabbri L, Scaglione M, Dario P, Ciuti G. A novel capacitive measurement device for longitudinal monitoring of bone fracture healing. Sensors (Basel). 2021;21(19):6694. doi:10.3390/s21196694</li><li>Wehner T, Gruchenberg K, Bindl R, Recknagel S, Steiner M, Ignatius A, et al. Temporal delimitation of the healing phases via monitoring of fracture callus stiffness in rats. J Orthop Res. 2014;32(12):1589-95. doi:10.1002/jor.22721</li><li>Bizzoca D, Vicenti G, Caiaffa V, Abate A, De Carolis O, Carrozzo M, et al. Assessment of fracture healing in orthopaedic trauma. Injury. 2023;54 Suppl 1:S46-52. doi:10.1016/j.injury.2020.11.014</li></ol>
+</section>
+<p class="srcnote">All figures are original diagrams; Figure 47.2 is illustrative and Figure 47.3 is drawn from values reported by Liu and colleagues. Product names are trademarks of their owners.</p>
+<section><h2>Cite this chapter</h2><div class="cite">Hoda S. <i>Smart Fixators.</i> In: Ilizarov Principles &amp; Limb Reconstruction. Chapter 47. Version 1.0. November 2026. Available at: https://www.drhoda.in/ilizarov-principles/chapters/047-smart-fixators/</div>
+<p class="tnote">ORCID 0009-0009-7148-4712 &middot; Version 1.0 &middot; chapters are revised; cite the
+version consulted.</p></section>
+<div class="nav"><a href="../046-ortho-suv-deftfix-frames/index.html">&larr; Ch 46</a><a href="../047a-next-generation-motorised-hexapods/index.html">Ch 47A &rarr;</a></div>
+<footer>
+<p><b>Ilizarov Principles &amp; Limb Reconstruction</b> &middot; Shamsul Hoda</p>
+<p>Free web edition, licensed <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license">CC BY-NC-ND 4.0</a>.
+You may read, share and cite it with attribution. You may not sell it, and you may not publish a
+modified version. A print and Kindle edition will follow once the volume is complete.</p>
+<p>Figures are original vector diagrams by the author unless a source is named in the caption.
+Clinical values are attributed in the text to the study that produced them.</p>
+</footer>
+</main></div>
+<div id="zbox" aria-hidden="true"><div id="zstage"><div id="zinner"></div></div>
+<div id="zctl"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">&minus;</button>
+<button id="zfit" aria-label="Fit">&#8634;</button><button id="zx" aria-label="Close">&times;</button></div>
+<div id="zcap"></div></div>
+<script>
+(function(){
+  var box=document.getElementById('zbox'),stage=document.getElementById('zstage'),inner=document.getElementById('zinner'),
+      cap=document.getElementById('zcap'),s=1,x=0,y=0,base=1,ptrs={},last=null,pd=0;
+  function apply(){inner.style.transform='translate('+x+'px,'+y+'px) scale('+s+')';}
+  function fit(){var W=stage.clientWidth,H=stage.clientHeight-80;var w=Math.min(W-24,1400);
+    inner.style.width=w+'px';var h=inner.offsetHeight||w*0.5;base=Math.min(1,(H)/h);s=base;
+    x=(W-w*s)/2;y=Math.max(60,(H-h*s)/2+40);apply();}
+  function zoomAt(f,cx,cy){var ns=Math.max(base*0.5,Math.min(s*f,8));x=cx-(cx-x)*ns/s;y=cy-(cy-y)*ns/s;s=ns;apply();}
+  function open(svg){inner.innerHTML='';var c=svg.cloneNode(true);c.removeAttribute('class');inner.appendChild(c);
+    var fc=svg.closest('figure');cap.innerHTML=fc&&fc.querySelector('figcaption')?fc.querySelector('figcaption').innerHTML:'';
+    box.classList.add('on');document.body.style.overflow='hidden';requestAnimationFrame(fit);}
+  function close(){box.classList.remove('on');document.body.style.overflow='';inner.innerHTML='';}
+  document.querySelectorAll('figure svg.fig').forEach(function(svg){
+    svg.addEventListener('click',function(){open(svg);});
+    var fc=svg.closest('figure').querySelector('figcaption');
+    if(fc&&!fc.querySelector('.zhint')){var h=document.createElement('span');h.className='zhint';h.textContent='Tap the figure to enlarge';fc.appendChild(h);}
+  });
+  document.getElementById('zx').onclick=close;
+  document.getElementById('zfit').onclick=fit;
+  document.getElementById('zin').onclick=function(){zoomAt(1.5,stage.clientWidth/2,stage.clientHeight/2);};
+  document.getElementById('zout').onclick=function(){zoomAt(1/1.5,stage.clientWidth/2,stage.clientHeight/2);};
+  document.addEventListener('keydown',function(e){if(!box.classList.contains('on'))return;
+    if(e.key==='Escape')close();if(e.key==='+'||e.key==='=')document.getElementById('zin').click();
+    if(e.key==='-')document.getElementById('zout').click();});
+  stage.addEventListener('wheel',function(e){e.preventDefault();zoomAt(e.deltaY<0?1.15:1/1.15,e.clientX,e.clientY);},{passive:false});
+  stage.addEventListener('pointerdown',function(e){stage.setPointerCapture(e.pointerId);ptrs[e.pointerId]=[e.clientX,e.clientY];
+    var k=Object.keys(ptrs);if(k.length===2){var a=ptrs[k[0]],b=ptrs[k[1]];pd=Math.hypot(a[0]-b[0],a[1]-b[1]);}last=[e.clientX,e.clientY];});
+  stage.addEventListener('pointermove',function(e){if(!(e.pointerId in ptrs))return;ptrs[e.pointerId]=[e.clientX,e.clientY];
+    var k=Object.keys(ptrs);if(k.length===2){var a=ptrs[k[0]],b=ptrs[k[1]],d=Math.hypot(a[0]-b[0],a[1]-b[1]);
+      if(pd){zoomAt(d/pd,(a[0]+b[0])/2,(a[1]+b[1])/2);}pd=d;}
+    else if(last){x+=e.clientX-last[0];y+=e.clientY-last[1];last=[e.clientX,e.clientY];apply();}});
+  function up(e){delete ptrs[e.pointerId];pd=0;var k=Object.keys(ptrs);last=k.length?ptrs[k[0]]:null;}
+  stage.addEventListener('pointerup',up);stage.addEventListener('pointercancel',up);
+  var tap=0;stage.addEventListener('dblclick',function(e){zoomAt(s>base*1.5?base/s:2,e.clientX,e.clientY);});
+  window.addEventListener('resize',function(){if(box.classList.contains('on'))fit();});
+})();
+</script>
+<script id="hoda-nav">(function(){var P="chapters/047-smart-fixators/index.html";
+function strip(u){return u.split('#')[0].split('?')[0];}
+function base(){var cands=[location.href,document.baseURI];var dir=P.replace(/[^/]*$/,'');
+ for(var i=0;i<cands.length;i++){var h=strip(cands[i]||'');if(!/^https?:/.test(h))continue;
+  if(h.slice(-P.length)===P)return h.slice(0,h.length-P.length);
+  if(dir&&h.slice(-dir.length)===dir)return h.slice(0,h.length-dir.length);}
+ for(var j=0;j<cands.length;j++){var g=strip(cands[j]||'');if(/^https?:/.test(g))return g.replace(/[^/]*$/,'');}
+ return null;}
+document.addEventListener('click',function(e){if(e.defaultPrevented||e.button||e.metaKey||e.ctrlKey)return;
+ var a=e.target.closest?e.target.closest('a[href]'):null;if(!a)return;var href=a.getAttribute('href');
+ if(!href||/^(https?:|mailto:|#|data:|javascript:)/i.test(href))return;
+ var u=new URL(href,'https://x.invalid/'+P);var b=base();if(b===null)return;
+ e.preventDefault();location.href=b+u.pathname.slice(1)+u.search+u.hash;},true);})();</script>
+</body></html>
