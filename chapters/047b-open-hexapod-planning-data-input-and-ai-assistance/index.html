@@ -409,7 +409,22 @@ figure svg.fig{cursor:zoom-in}
 <tr><td>AI</td><td>Training on frames and deformed bones</td><td>Agreement with expert readers</td></tr>
 <tr><td>Clinical</td><td>Prospective study with ethics approval</td><td>Residual deformity, prescriptions, complications</td></tr>
 <tr><td>Teaching</td><td>Open calculator in courses</td><td>Residents can predict strut changes</td></tr>
-</tbody></table></div></section>
+</tbody></table></div>
+<p>The review in Section 47B.11 also shows where the evidence stops, and each gap is a research question in its own right (Table 47B.13). No published study has tested AI measurement on films of deformed bones inside a frame, low-dose CT with rings and wires in place, or the effect of joint play on the number of residual prescriptions. The first step the author intends is a bench study comparing the open calculator with an established program on saw-bone deformities, reported as a technical note; it is quick, needs no patient, and records the method in the literature before the clinical work begins. Health economics belongs in the design from the start, since cost, internet access and special films were the barriers named in the first Indian series (Chaudhary 2007).</p>
+<p class="tcap"><b>Table 47B.13</b> &nbsp;Open research questions</p>
+<div class="tw"><table><thead><tr>
+<th>Question</th>
+<th>Study design</th>
+<th>Primary measure</th>
+</tr></thead><tbody>
+<tr><td>Does the open calculator agree with a commercial program?</td><td>Bench, saw-bone deformities; then shadow use</td><td>Strut lengths; final alignment within strut increment</td></tr>
+<tr><td>How accurate is confidence-flagged AI on films of bones in frames?</td><td>Diagnostic study against expert readers</td><td>Error in angles and mounting values; calibration of confidence</td></tr>
+<tr><td>Is low-dose CT with rings and wires reliable for rotation?</td><td>Phantom, then patients with a frame</td><td>Agreement with CT without frame; artefact score</td></tr>
+<tr><td>Does a play check reduce residual prescriptions?</td><td>Prospective cohort with and without preload protocol</td><td>Number of residual programmes</td></tr>
+<tr><td>Rings-First with computed safe days</td><td>Prospective series</td><td>Prescriptions; days to correction; nerve events</td></tr>
+<tr><td>What does open planning cost in Indian practice?</td><td>Health-economic analysis</td><td>Cost per corrected limb; access</td></tr>
+</tbody></table></div>
+<p class="tnote">Each question needs ethics approval where patients are involved; the bench study comes first.</p></section>
 <aside class="box teal"><h4>CLINICAL PEARLS</h4><ul><li>The arithmetic is simple; the measurements are where plans go wrong.</li><li>Calibrate every film used for planning.</li><li>Mount each ring square to its fragment and put the origin at the CORA.</li><li>Solve the frame backwards before the prescription leaves the clinic.</li><li>Measure axial rotation carefully: it is the largest source of residual.</li><li>Standing full-length film before and after; low-dose CT before and with the frame on.</li><li>AI measures and checks; the surgeon decides.</li></ul></aside>
 <aside class="box rose"><h4>PITFALLS AND HOW TO AVOID THEM</h4><ul><li>Using an untested calculator on a patient.</li><li>Letting AI choose the rate or the structure at risk.</li><li>Uncalibrated films for mounting parameters.</li><li>Not recording strut joint positions in theatre.</li><li>Struts too short or too long for the end position.</li><li>Ignoring joint play: check films with the frame unloaded can mislead.</li></ul></aside>
 <section><h2>Decision Algorithm</h2>
@@ -450,7 +465,7 @@ figure svg.fig{cursor:zoom-in}
 <p>Prior art and accuracy. Taylor 2002; Liu 2021; Liu 2025; Zhang 2019; Faschingbauer 2015; Krappinger 2014; Zhao 2026 (CT); Hodel 2024; Duan 2022.</p>
 <p>Frame mechanics. Henderson 2017; Greinwald 2021; Fenton 2021; Zamani 2026; Gosselin 1990; Merlet 2006.</p>
 </section>
-<section><h2>Future Perspectives</h2><ul><li>AI trained on deformed bones in frames.</li><li>Automatic reading of ring and strut positions from calibrated images.</li><li>An open data-sheet format shared between hexapod systems.</li><li>Shadow and prospective studies against commercial programs.</li></ul></section>
+<section><h2>Future Perspectives</h2><ul><li>Bench technical note: open calculator against an established program.</li><li>AI trained on deformed bones in frames.</li><li>Automatic reading of ring and strut positions from calibrated images.</li><li>An open data-sheet format shared between hexapod systems.</li><li>Shadow and prospective studies against commercial programs.</li></ul></section>
 <aside class="box gold"><h4>KEY MESSAGES</h4><ul><li>Strut lengths follow from ring position by open geometry: L = | p + R·b − a |.</li><li>Planning software adds bookkeeping that can be written out and checked.</li><li>Mounting and deformity measurements, not the arithmetic, cause most residual deformity.</li><li>AI can help measure and check but must not decide the plan.</li><li>Guardrails run on every plan: input gates, plan gates along the whole path, and release gates with uncertainty.</li><li>The concept must be tested on models and in shadow use before clinical study.</li></ul></aside>
 <section id="refs"><h2>References</h2>
 <p class="tnote">Vancouver style. Journal references were checked on PubMed in December 2026; Stewart 1965, Gosselin 1990 and Merlet 2006 are engineering works not indexed in PubMed; Taylor 2002 and Solomin 2017 are technique manuals and the Massobrio–Mora chapters were read in the book itself. The worked example was calculated with the open calculator written for this chapter (tools/open_hexapod.py) and is a teaching case, not a patient.</p>
