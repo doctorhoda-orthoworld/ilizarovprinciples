@@ -156,26 +156,3 @@ li.toc2 .s{font-family:var(--display);font-style:italic;color:var(--muted);font-
 .hbar a.hhome.brand img{width:30px;height:30px;display:block;flex:none;border-radius:50%;background:#fff}
 .hbar a.hhome.brand:hover{background:none;opacity:.85}
 @media (max-width:420px){.hbar a.hhome.brand span{font-size:14.5px}}
-
-/* animated author avatar (v1.5): idle bob + occasional wave / walk / jump */
-img.av{transform-origin:50% 100%;animation:avbob 3.8s ease-in-out infinite;animation-delay:var(--d,0s);will-change:transform}
-img.av.act-wave{animation:avwave 11s ease-in-out infinite;animation-delay:var(--d,0s)}
-img.av.act-walk{animation:avwalk 13s ease-in-out infinite;animation-delay:var(--d,0s)}
-img.av.act-jump{animation:avjump 9s ease-in-out infinite;animation-delay:var(--d,0s)}
-img.av:hover{animation:avhello .8s ease-in-out 2}
-@keyframes avbob{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(-4px) rotate(-2.5deg)}50%{transform:translateY(0) rotate(0)}75%{transform:translateY(-3px) rotate(2.5deg)}}
-@keyframes avwave{0%,60%,100%{transform:translateY(0) rotate(0)}10%,30%,50%{transform:translateY(-3px) rotate(1.5deg)}20%,40%{transform:translateY(0) rotate(-1.5deg)}
- 66%{transform:rotate(-12deg)}72%{transform:rotate(12deg)}78%{transform:rotate(-12deg)}84%{transform:rotate(12deg)}90%{transform:rotate(-6deg)}95%{transform:rotate(0)}}
-@keyframes avwalk{0%,58%,100%{transform:translate(0,0) scaleX(1)}15%,45%{transform:translate(0,-3px) rotate(1.5deg)}30%{transform:translate(0,0) rotate(-1.5deg)}
- 61%{transform:translate(-6px,-4px) rotate(-6deg)}64%{transform:translate(-12px,0) rotate(5deg)}67%{transform:translate(-18px,-4px) rotate(-6deg)}70%{transform:translate(-24px,0) rotate(5deg)}
- 72%{transform:translate(-24px,0) scaleX(-1)}75%{transform:translate(-18px,-4px) scaleX(-1) rotate(6deg)}78%{transform:translate(-12px,0) scaleX(-1) rotate(-5deg)}81%{transform:translate(-6px,-4px) scaleX(-1) rotate(6deg)}84%{transform:translate(0,0) scaleX(-1) rotate(-5deg)}87%{transform:translate(0,0) scaleX(1)}}
-@keyframes avjump{0%,62%,100%{transform:translateY(0) scale(1,1)}15%,45%{transform:translateY(-3px) rotate(2deg)}30%{transform:translateY(0) rotate(-2deg)}
- 66%{transform:translateY(0) scale(1.08,.9)}72%{transform:translateY(-22px) scale(.95,1.06) rotate(-4deg)}76%{transform:translateY(-26px) scale(1,1) rotate(4deg)}82%{transform:translateY(0) scale(1.1,.88)}86%{transform:translateY(-6px) scale(.98,1.03)}90%{transform:translateY(0) scale(1,1)}}
-@keyframes avhello{0%,100%{transform:rotate(0)}25%{transform:rotate(-9deg) scale(1.05)}75%{transform:rotate(9deg) scale(1.05)}}
-@media (prefers-reduced-motion:reduce){img.av,img.av[class*="act-"]{animation:none}}
-@media print{img.av,img.av[class*="act-"]{animation:none}}
-aside.box{overflow:visible;display:flow-root}
-img.av{cursor:pointer}
-img.av.av-boop{animation:avboop .45s ease-out 1}
-@keyframes avboop{0%{transform:scale(1)}35%{transform:scale(1.18,.86) translateY(2px)}70%{transform:scale(.94,1.08) translateY(-8px)}100%{transform:scale(1)}}
-img.av:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:6px}
