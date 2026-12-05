@@ -23,3 +23,10 @@ These changes were made in the built site. If the site is rebuilt from source, c
 8. IMPORTANT, supersedes 5-7 (avatar v2.0): the whole avatar system now lives in ONE file, avatar/avatar.js (outfits, idle bob, flip-book wave/walk/jump from avatar/act/, click sounds, mute). The build only needs to add this before </body> on every page that has img.av:
    <script defer src="{root}avatar/avatar.js?v=2.1"></script>
    Keep avatar/v/ (48 outfit PNGs) and avatar/act/ (flip-book frames). If a rebuild drops it, run: python3 tools/apply-avatar.py
+
+## Merged into the book source (6 Dec 2026)
+Items 1–4 and 8 are now in the build, so rebuilds no longer undo them:
+- Ch161 co-author (Leonid N. Solomin), section 161.2A and the 2026 references: content/ch161.json v1.5 plus co-author support in gen_reader.py, chapter.py and design.py.
+- Acknowledgements (Parihar, Sharma, Soni, Salameh): tools/front_matter.py.
+- Privacy footer line and avatar.js on every page with img.av: tools/live_patches.py, run by deploy.sh after every deploy.
+privacy.html and avatar/ (avatar.js, v/, act/) stay repo-only; deploy.sh lays the build over the live repo, so they are kept.
