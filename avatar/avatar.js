@@ -1,6 +1,6 @@
-/* Ilizarov Principles — animated author avatar (all-in-one, v2.0)
+/* Ilizarov Principles — animated author avatar (all-in-one, v2.1)
    - different outfit at each placement (avatar/v/hoda_<mood>_<0-7>.png)
-   - idle bob; "cool" avatars do flip-book actions (wave / walk / jump) from avatar/act/
+   - idle bob; every avatar does flip-book actions (wave / walk / jump) from avatar/act/
    - quirky click sounds (Web Audio), double-click to mute; respects reduced motion
    Include once per page: <script defer src="<root>/avatar/avatar.js"></script> */
 (function(){
@@ -17,16 +17,16 @@
   function h(s){var x=0;for(var i=0;i<s.length;i++)x=(x*31+s.charCodeAt(i))|0;return Math.abs(x);}
   var ph=h(location.pathname), ACTS=['wave','walk','jump'];
   var F={wave:['w2','waveB','w2','waveB','w2','waveB'],walk:['walkA','walkB','walkA','walkB','walkA','walkB'],jump:['jumpA','jumpB','jumpB','jumpA']};
-  function fr(n){return base+'avatar/act/cool_'+n+'.png';}
-  var pre=[];['w2','waveB','walkA','walkB','jumpA','jumpB'].forEach(function(n){var i=new Image();i.src=fr(n);pre.push(i);});
+  function fr(m,n){return base+'avatar/act/'+m+'_'+n+'.png';}
+  var pre=[], seen={};
   var ims=[].slice.call(document.querySelectorAll('img.av')), coolN=0;
   ims.forEach(function(img,i){
     var src=img.getAttribute('src')||'', m=src.match(/hoda_([a-z]+)(?:_\d)?\.png/); if(!m) return;
     var mood=m[1], dir=src.slice(0,src.indexOf('avatar/'));
     img.style.setProperty('--d',(-((ph+i*13)%36)/10)+'s');
     img.setAttribute('tabindex','0'); img.setAttribute('role','button');
-    if(mood==='cool'){ img.dataset.act=ACTS[(ph+coolN++)%3]; img.dataset.home=dir+'avatar/v/hoda_cool_0.png'; }
-    else { img.dataset.home=dir+'avatar/v/hoda_'+mood+'_'+((ph+i*5)%8)+'.png'; }
+    img.dataset.mood=mood; img.dataset.act=ACTS[(ph+coolN++)%3]; img.dataset.home=dir+'avatar/v/hoda_'+mood+'_0.png';
+    if(!seen[mood]){ seen[mood]=1; ['w2','waveB','walkA','walkB','jumpA','jumpB'].forEach(function(n){var p=new Image(); p.src=fr(mood,n); pre.push(p);}); }
     img.src=img.dataset.home;
     if(!img.title) img.title='Click me! (double-click to mute)';
   });
@@ -35,7 +35,7 @@
     var seq=F[act], k=0, home=img.dataset.home;
     (function step(){
       if(k>=seq.length){ img.src=home; img.style.transform=''; img.classList.remove('av-acting'); delete img.dataset.busy; done&&done(); return; }
-      var n=seq[k]; img.src=fr(n);
+      var n=seq[k]; img.src=fr(img.dataset.mood,n);
       if(act==='walk') img.style.transform='translateX('+(-6*(k<3?k+1:6-k))+'px)';
       if(act==='jump') img.style.transform=(n==='jumpB')?'translateY(-16px)':'translateY(2px)';
       if(act==='wave') img.style.transform='rotate('+(k%2?3:-3)+'deg)';
