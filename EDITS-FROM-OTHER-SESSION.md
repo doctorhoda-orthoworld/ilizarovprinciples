@@ -11,3 +11,5 @@ These changes were made in the built site. If the site is rebuilt from source, c
    - MCQs 11–12, key message, evidence update line, source note.
 2. **Privacy page** privacy.html, and a footer line "Privacy & cookies · Licence · Medical notice" on every page (index: extra footer span). Needed for Google AdSense.
 3. **Acknowledgements**: expanded Dr Mangal Parihar; added Prof. (Dr) Jayant Sharma (Unique Hospital, Annapurna Nagar, Indore) and Dr Amar B. Soni.
+
+4. Acknowledgements: Prof. Ghassan Salameh affiliation → "Head, Salamehfix Limb Lengthening & Reconstruction Center, Tartous, Syria, and Frankfurt, Germany".
