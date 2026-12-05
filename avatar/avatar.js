@@ -1,4 +1,4 @@
-/* Ilizarov Principles — animated author avatar (all-in-one, v2.1)
+/* Ilizarov Principles — animated author avatar (all-in-one, v2.2)
    - different outfit at each placement (avatar/v/hoda_<mood>_<0-7>.png)
    - idle bob; every avatar does flip-book actions (wave / walk / jump) from avatar/act/
    - quirky click sounds (Web Audio), double-click to mute; respects reduced motion
@@ -7,7 +7,7 @@
   var me=document.currentScript, base=me?me.src.replace(/avatar\/avatar\.js.*$/,''):'/';
   var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
   var css="img.av{cursor:pointer;transform-origin:50% 100%;animation:avbob 3.8s ease-in-out infinite;animation-delay:var(--d,0s)}"+
-  "@keyframes avbob{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(-4px) rotate(-2.5deg)}50%{transform:translateY(0) rotate(0)}75%{transform:translateY(-3px) rotate(2.5deg)}}"+
+  "@keyframes avbob{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(-7px) rotate(-4deg)}50%{transform:translateY(0) rotate(0)}75%{transform:translateY(-6px) rotate(4deg)}}"+
   "img.av:hover{animation:avhello .8s ease-in-out 2}@keyframes avhello{0%,100%{transform:rotate(0)}25%{transform:rotate(-9deg) scale(1.05)}75%{transform:rotate(9deg) scale(1.05)}}"+
   "img.av.av-acting{animation:none!important;transition:transform .2s ease-out}"+
   "img.av.av-boop{animation:avboop .45s ease-out 1}@keyframes avboop{0%{transform:scale(1)}35%{transform:scale(1.18,.86) translateY(2px)}70%{transform:scale(.94,1.08) translateY(-8px)}100%{transform:scale(1)}}"+
@@ -44,9 +44,9 @@
   }
   /* occasional actions for cool avatars in view */
   if(!RM && 'IntersectionObserver' in window){
-    var vis=new Set(), io=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?vis.add(e.target):vis.delete(e.target);});});
+    var vis=new Set(), io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){vis.add(e.target);if(!e.target.dataset.seen){e.target.dataset.seen='1';setTimeout(function(){play(e.target,e.target.dataset.act);},400);}}else vis.delete(e.target);});},{threshold:0.4});
     ims.forEach(function(img){ if(img.dataset.act) io.observe(img); });
-    setInterval(function(){ vis.forEach(function(img){ if(Math.random()<0.18) play(img,img.dataset.act); }); },2500);
+    setInterval(function(){ vis.forEach(function(img){ if(Math.random()<0.5) play(img,img.dataset.act); }); },2500);
   }
   /* sounds */
   var ctx=null, muted=false; try{muted=localStorage.getItem('avSfxMuted')==='1';}catch(e){}
