@@ -156,3 +156,11 @@ li.toc2 .s{font-family:var(--display);font-style:italic;color:var(--muted);font-
 .hbar a.hhome.brand img{width:30px;height:30px;display:block;flex:none;border-radius:50%;background:#fff}
 .hbar a.hhome.brand:hover{background:none;opacity:.85}
 @media (max-width:420px){.hbar a.hhome.brand span{font-size:14.5px}}
+
+/* animated author avatar (v1.4) */
+img.av{transform-origin:50% 100%;animation:avbob 3.8s ease-in-out infinite;animation-delay:var(--d,0s);will-change:transform}
+img.av:hover{animation:avwave .8s ease-in-out 2}
+@keyframes avbob{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(-4px) rotate(-2.5deg)}50%{transform:translateY(0) rotate(0)}75%{transform:translateY(-3px) rotate(2.5deg)}}
+@keyframes avwave{0%,100%{transform:rotate(0)}25%{transform:rotate(-9deg) scale(1.04)}75%{transform:rotate(9deg) scale(1.04)}}
+@media (prefers-reduced-motion:reduce){img.av{animation:none}}
+@media print{img.av{animation:none}}

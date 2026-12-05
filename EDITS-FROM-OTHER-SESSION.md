@@ -13,3 +13,5 @@ These changes were made in the built site. If the site is rebuilt from source, c
 3. **Acknowledgements**: expanded Dr Mangal Parihar; added Prof. (Dr) Jayant Sharma (Unique Hospital, Annapurna Nagar, Indore) and Dr Amar B. Soni.
 
 4. Acknowledgements: Prof. Ghassan Salameh affiliation → "Head, Salamehfix Limb Lengthening & Reconstruction Center, Tartous, Syria, and Frankfurt, Germany".
+
+5. Animated author avatar with varied outfits (Dec 2026): 48 outfit variants in avatar/v/hoda_{mood}_{0-7}.png (6 moods x 8 colourways: 0 original, 1 maroon/charcoal, 2 olive/khaki, 3 teal/navy, 4 mustard/brown, 5 sky/grey, 6 white/black, 7 purple/stone; scrubs for pitfall). In every chapter, img.av src -> avatar/v/hoda_<mood>_<(chapterIndex*5+n)%8>.png with style="--d:<negative delay>s". book.css: appended "animated author avatar" block (avbob idle bob, avwave on hover, reduced-motion and print off). Please port into the build templates.
