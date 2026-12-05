@@ -1,0 +1,13 @@
+# Edits made directly to the published HTML (5–6 Dec 2026) — port these into the book source
+
+These changes were made in the built site. If the site is rebuilt from source, carry them into the source first or they will be lost again.
+
+1. **Chapter 161, Joint Contractures (v1.3)**
+   - Byline: Shamsul Hoda · Leonid N. Solomin; cite line "Hoda S, Solomin LN."; JSON-LD author adds Solomin (ORCID 0000-0003-3705-3280).
+   - New Section 161.2A "The Orthopaedic Hexapod for Knee Stiffness and Dislocation" (TOC entry, Tables 161.5–161.7, pearls box).
+   - Fig 161.3 caption: remove "20 cm above / 12–13 cm below"; refer to Section 161.2A and Table 161.5.
+   - Ref 14 → Solomin L, Rokhoev S. Orthopedic hexapod in knee joint stiffness and dislocations treatment. In: Solomin LN, ed. The Basic Principles of External Skeletal Fixation… 3rd ed. Springer Nature; 2026. Ch 136. doi:10.1007/978-3-031-91018-0_136
+   - Ref 17 added: Rokhoev SA, Chugaev DV, Solomin LN. Travmatologiya i ortopediya Rossii. 2022;28(2):7-19. doi:10.17816/2311-2905-1756
+   - MCQs 11–12, key message, evidence update line, source note.
+2. **Privacy page** privacy.html, and a footer line "Privacy & cookies · Licence · Medical notice" on every page (index: extra footer span). Needed for Google AdSense.
+3. **Acknowledgements**: expanded Dr Mangal Parihar; added Prof. (Dr) Jayant Sharma and Dr Amar B. Soni.
