@@ -10,4 +10,4 @@ These changes were made in the built site. If the site is rebuilt from source, c
    - Ref 17 added: Rokhoev SA, Chugaev DV, Solomin LN. Travmatologiya i ortopediya Rossii. 2022;28(2):7-19. doi:10.17816/2311-2905-1756
    - MCQs 11–12, key message, evidence update line, source note.
 2. **Privacy page** privacy.html, and a footer line "Privacy & cookies · Licence · Medical notice" on every page (index: extra footer span). Needed for Google AdSense.
-3. **Acknowledgements**: expanded Dr Mangal Parihar; added Prof. (Dr) Jayant Sharma and Dr Amar B. Soni.
+3. **Acknowledgements**: expanded Dr Mangal Parihar; added Prof. (Dr) Jayant Sharma (Unique Hospital, Annapurna Nagar, Indore) and Dr Amar B. Soni.
