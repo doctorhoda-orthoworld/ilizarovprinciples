@@ -21,5 +21,5 @@ These changes were made in the built site. If the site is rebuilt from source, c
 7. Avatar sounds (v1.6): new avatar/sfx.js (Web Audio, no audio files) loaded with <script defer src="../../avatar/sfx.js"> before </body> on every chapter that has avatars. Click/tap/Enter on an avatar plays a quirky sound by action (jump boing, wave chirp, walk tip-taps, pitfall uh-oh, pearl ding, idle hmm-hm) plus a squash "boop"; double-click toggles mute (localStorage avSfxMuted). book.css: img.av cursor pointer, .av-boop keyframes, focus outline; links now book.css?v=1.6.
 
 8. IMPORTANT, supersedes 5-7 (avatar v2.0): the whole avatar system now lives in ONE file, avatar/avatar.js (outfits, idle bob, flip-book wave/walk/jump from avatar/act/, click sounds, mute). The build only needs to add this before </body> on every page that has img.av:
-   <script defer src="{root}avatar/avatar.js"></script>
+   <script defer src="{root}avatar/avatar.js?v=2.1"></script>
    Keep avatar/v/ (48 outfit PNGs) and avatar/act/ (flip-book frames). If a rebuild drops it, run: python3 tools/apply-avatar.py
