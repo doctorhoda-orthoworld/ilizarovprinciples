@@ -1,4 +1,4 @@
-/* Ilizarov Principles — animated author avatar (all-in-one, v2.2)
+/* Ilizarov Principles — animated author avatar (all-in-one, v2.3)
    - different outfit at each placement (avatar/v/hoda_<mood>_<0-7>.png)
    - idle bob; every avatar does flip-book actions (wave / walk / jump) from avatar/act/
    - quirky click sounds (Web Audio), double-click to mute; respects reduced motion
@@ -6,8 +6,8 @@
 (function(){
   var me=document.currentScript, base=me?me.src.replace(/avatar\/avatar\.js.*$/,''):'/';
   var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var css="img.av{cursor:pointer;transform-origin:50% 100%;animation:avbob 3.8s ease-in-out infinite;animation-delay:var(--d,0s)}"+
-  "@keyframes avbob{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(-7px) rotate(-4deg)}50%{transform:translateY(0) rotate(0)}75%{transform:translateY(-6px) rotate(4deg)}}"+
+  var css="img.av{cursor:pointer;transform-origin:50% 100%;animation:avbob 2.6s ease-in-out infinite;animation-delay:var(--d,0s)}"+
+  "@keyframes avbob{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(-12px) rotate(-6deg)}50%{transform:translateY(0) rotate(0)}75%{transform:translateY(-10px) rotate(6deg)}}"+
   "img.av:hover{animation:avhello .8s ease-in-out 2}@keyframes avhello{0%,100%{transform:rotate(0)}25%{transform:rotate(-9deg) scale(1.05)}75%{transform:rotate(9deg) scale(1.05)}}"+
   "img.av.av-acting{animation:none!important;transition:transform .2s ease-out}"+
   "img.av.av-boop{animation:avboop .45s ease-out 1}@keyframes avboop{0%{transform:scale(1)}35%{transform:scale(1.18,.86) translateY(2px)}70%{transform:scale(.94,1.08) translateY(-8px)}100%{transform:scale(1)}}"+
