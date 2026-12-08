@@ -30,3 +30,6 @@ Items 1–4 and 8 are now in the build, so rebuilds no longer undo them:
 - Acknowledgements (Parihar, Sharma, Soni, Salameh): tools/front_matter.py.
 - Privacy footer line and avatar.js on every page with img.av: tools/live_patches.py, run by deploy.sh after every deploy.
 privacy.html and avatar/ (avatar.js, v/, act/) stay repo-only; deploy.sh lays the build over the live repo, so they are kept.
+
+## Ch 70A merged into the book source (8 Dec 2026)
+The live-only content of Ch 70A (section "Exercises by Frame Segment", the clinic video figures in 70A.3, 70A.4 and 70A.7, and the patient-education animations) is now in content/ch70A.json as "rawfig" blocks, and Ch 70A is off tools/live_owned.txt. Please edit Ch 70A in the book source from now on, not on this page, or the next deploy will overwrite the change.
