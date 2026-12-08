@@ -32,7 +32,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Chapter 141 · Atlas I — Hexapod &amp; Computer Assisted Surgery">
 <meta name="twitter:image" content="https://ilizarovprinciples.com/og/ch141.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Chapter", "name": "Atlas I — Hexapod & Computer Assisted Surgery", "position": "141", "url": "https://ilizarovprinciples.com/chapters/141-atlas-i-hexapod-computer-assisted-surgery/", "inLanguage": "en", "isAccessibleForFree": true, "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/", "version": "1.3", "description": "Section I covers hexapod frames — the Taylor Spatial Frame, Ortho-SUV, MaxFrame and DeftFix — strut adjustment, software planning, and the newer automated and robotic tools. Chapters 44 to 47, 104, 105 and 127 hold the evidence.", "author": [{"@type": "Person", "name": "Shamsul Hoda", "sameAs": ["https://orcid.org/0009-0009-7148-4712", "https://www.drhoda.in/"]}], "publisher": {"@type": "Person", "name": "Shamsul Hoda"}, "isPartOf": {"@type": "Book", "name": "Ilizarov Principles & Limb Reconstruction", "url": "https://ilizarovprinciples.com/"}, "image": "https://ilizarovprinciples.com/og/ch141.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Chapter", "name": "Atlas I — Hexapod & Computer Assisted Surgery", "position": "141", "url": "https://ilizarovprinciples.com/chapters/141-atlas-i-hexapod-computer-assisted-surgery/", "inLanguage": "en", "isAccessibleForFree": true, "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/", "version": "1.4", "description": "Section I covers hexapod frames — the Taylor Spatial Frame, Ortho-SUV, MaxFrame and DeftFix — strut adjustment, software planning, and the newer automated and robotic tools. Chapters 44 to 47, 104, 105 and 127 hold the evidence.", "author": [{"@type": "Person", "name": "Shamsul Hoda", "sameAs": ["https://orcid.org/0009-0009-7148-4712", "https://www.drhoda.in/"]}], "publisher": {"@type": "Person", "name": "Shamsul Hoda"}, "isPartOf": {"@type": "Book", "name": "Ilizarov Principles & Limb Reconstruction", "url": "https://ilizarovprinciples.com/"}, "image": "https://ilizarovprinciples.com/og/ch141.png"}</script>
 <link rel="stylesheet" href="../../book.css">
 
 <style id="hoda-bar-css">
@@ -430,12 +430,50 @@ figure svg.fig{cursor:zoom-in}
 <p>Caution: Check software calculations against the films.</p></section>
 <section id="s-141.4"><h2><span class="sn">141.4</span>Plate I4 — MaxFrame Technique</h2><p>A hexapod system with software-led planning; principles as for other hexapods (Chapter 44).</p>
 <p>MaxFrame follows the same principles: correct mounting, accurate parameters and a safe schedule.</p>
+<p>Every system needs the mounting parameters, the offsets of the reference ring from the chosen origin on the reference fragment (Figure 141.9, from Chapter 44).</p>
+<figure id="fig-141-9"><svg class="fig" preserveAspectRatio="xMinYMin meet" viewBox="0 0 481.89 198.43" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip_hx_mount">
+		<rect x="0" y="0" width="481.8897637795276" height="198.42519685039372"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-198)" style="clip-path: url(#clip_hx_mount)">
+		<g transform="">
+			<rect x="0" y="0" width="481.8897637795276" height="198.42519685039372" style="stroke: none; stroke-linecap: butt; stroke-width: 0.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="175.77212798351377" y="184.25196850393704" style="font-family: Sans-Bold; font-size: 7.4px;fill: rgb(2%,10%,20%); stroke:none;" transform="translate(0,368) scale(1,-1)">Telling the software where the ring is</text>
+			<image x="105.11811023622049" y="17.864173228346445" width="25.0984251968504" height="149.55708661417324" href="../../img/fig/30347504053fcb65.png" transform="matrix(1,0,0,-1,0,185.285433)"/>
+			<path d="M 39.685039,130.393701 L 209.76378,130.393701 Z" style="stroke: rgb(4%,14%,27%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<circle cx="130.3937007874016" cy="130.3937007874016" r="3.4015748031496065" style="stroke: rgb(2%,10%,20%); stroke-linecap: butt; stroke-width: 0; fill: rgb(2%,10%,20%); fill-rule: evenodd;"/>
+			<text x="133.22834645669292" y="136.06299212598427" style="font-family: Sans; font-size: 4.4px;fill: rgb(2%,10%,20%); stroke:none;" transform="translate(0,272) scale(1,-1)">ring centre</text>
+			<circle cx="113.38582677165356" cy="73.70078740157481" r="3.968503937007874" style="stroke: rgb(75%,33%,29%); stroke-linecap: butt; stroke-width: 0; fill: rgb(75%,33%,29%); fill-rule: evenodd;"/>
+			<text x="68.03149606299213" y="62.36220472440945" style="font-family: Sans; font-size: 4.6px;fill: rgb(75%,33%,29%); stroke:none;" transform="translate(0,124) scale(1,-1)">origin</text>
+			<path d="M 113.385827,85.03937 L 130.393701,85.03937 Z" style="stroke: rgb(5%,48%,48%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<path d="M 130.393701,85.03937 L 127.310827,86.476938 Z" style="stroke: rgb(5%,48%,48%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<path d="M 130.393701,85.03937 L 127.310827,83.601802 Z" style="stroke: rgb(5%,48%,48%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<path d="M 113.385827,85.03937 L 116.468701,83.601802 Z" style="stroke: rgb(5%,48%,48%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<path d="M 113.385827,85.03937 L 116.468701,86.476938 Z" style="stroke: rgb(5%,48%,48%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="121.88976377952757" y="85.03937007874016" style="font-family: Sans; font-size: 6.2px;fill: rgb(5%,48%,48%); stroke:none;" transform="translate(0,170) scale(1,-1)"></text>
+			<text x="136.06299212598427" y="82.20472440944883" style="font-family: Sans; font-size: 4.4px;fill: rgb(5%,48%,48%); stroke:none;" transform="translate(0,164) scale(1,-1)">AP-view offset</text>
+			<path d="M 124.724409,73.700787 L 124.724409,130.393701 Z" style="stroke: rgb(78%,63%,15%); stroke-linecap: butt; stroke-width: 0.6; stroke-dasharray: 1.2, 0.8;"/>
+			<text x="22.67716535433071" y="102.0472440944882" style="font-family: Sans; font-size: 4.4px;fill: rgb(78%,63%,15%); stroke:none;" transform="translate(0,204) scale(1,-1)">axial offset</text>
+			<text x="78.50911778727856" y="8.503937007874017" style="font-family: Sans-Bold; font-size: 5.0px;fill: rgb(2%,10%,20%); stroke:none;" transform="translate(0,17) scale(1,-1)">A  AP view (lateral view alike)</text>
+			<circle cx="357.1653543307087" cy="96.37795275590553" r="56.69291338582678" style="stroke: rgb(4%,14%,27%); stroke-linecap: butt; stroke-width: 1.4; fill: none; fill-rule: evenodd;"/>
+			<circle cx="368.5039370078741" cy="87.87401574803151" r="14.173228346456694" style="stroke: rgb(23%,29%,36%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(95%,96%,97%); fill-rule: evenodd;"/>
+			<rect x="351.49606299212604" y="150.23622047244095" width="11.338582677165334" height="11.338582677165363" style="stroke: rgb(2%,10%,20%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(78%,63%,15%); fill-rule: evenodd;"/>
+			<text x="368.5039370078741" y="164.40944881889766" style="font-family: Sans; font-size: 4.4px;fill: rgb(78%,63%,15%); stroke:none;" transform="translate(0,328) scale(1,-1)">master tab</text>
+			<polyline points="357.1654 130.3937, 357.6601 130.3901, 358.1547 130.3793, 358.6491 130.3613, 359.1432 130.3362, 359.6369 130.3038, 360.13 130.2643, 360.6225 130.2176, 361.1143 130.1637, 361.6053 130.1027, 362.0953 130.0346, 362.5843 129.9593, 363.0721 129.8769, 363.5587 129.7875, 364.0439 129.691, 364.5277 129.5874, 365.0099 129.4768, 365.4905 129.3592, 365.9693 129.2346, 366.4462 129.1031, 366.9212 128.9647, 367.3941 128.8193, 367.8648 128.6672, 368.3333 128.5081, 368.7994 128.3423" style="stroke: rgb(5%,48%,48%); stroke-linecap: butt; stroke-width: 0.7; fill: None; fill-rule: evenodd;"/>
+			<path d="M 357.165354,96.377953 L 376.440945,149.669291 Z" style="stroke: rgb(5%,48%,48%); stroke-linecap: butt; stroke-width: 0.5; stroke-dasharray: 1.0, 0.8;"/>
+			<text x="396.85039370078744" y="130.3937007874016" style="font-family: Sans; font-size: 4.4px;fill: rgb(5%,48%,48%); stroke:none;" transform="translate(0,260) scale(1,-1)">rotary offset</text>
+			<text x="341.8809305025837" y="8.503937007874017" style="font-family: Sans-Bold; font-size: 5.0px;fill: rgb(2%,10%,20%); stroke:none;" transform="translate(0,17) scale(1,-1)">B  Axial view</text>
+		</g>
+	</g>
+</svg><figcaption><b>Figure 141.9</b> &nbsp;Mounting parameters. The software must know where the reference ring sits relative to the origin — the chosen point on the reference fragment. In the Taylor convention these are the AP, lateral and axial offsets of the ring centre from the origin and the rotary offset of the ring&#x27;s master tab from the anterior. Errors in these numbers produce residual deformity even when the deformity itself was measured correctly.<span class="fsrc">Original schematic by the author; sources: Taylor (2008) and Gessmann and colleagues (2021).</span></figcaption></figure>
 <ol><li>Mount orthogonally.</li><li>Films.</li><li>Parameters.</li><li>Schedule.</li><li>Residual correction.</li></ol>
 <p>Caution: Each system&#x27;s software has its own conventions; learn them before use.</p></section>
 <section id="s-141.5"><h2><span class="sn">141.5</span>Plate I5 — Deftfix by Pitkar Technique</h2><p>An Indian hexapod system; workflow as in Chapter 46.</p>
 <p>Deftfix is an Indian hexapod system; the workflow is that of Chapter 46.</p>
 <ol><li>Mount orthogonally.</li><li>Films.</li><li>Parameters.</li><li>Schedule.</li><li>Residual correction.</li></ol>
-<figure id="fig-141-9"><svg class="fig" preserveAspectRatio="xMinYMin meet" viewBox="0 0 481.89 130.39" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+<figure id="fig-141-10"><svg class="fig" preserveAspectRatio="xMinYMin meet" viewBox="0 0 481.89 130.39" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
 	<title>...</title>
 	<desc>...</desc>
 	<clipPath id="clip_os_india_choice">
@@ -462,12 +500,12 @@ figure svg.fig{cursor:zoom-in}
 			<text x="331.65354330708664" y="38.83464566929134" style="font-family: Sans; font-size: 5.0px;fill: rgb(13%,18%,24%); stroke:none;" transform="translate(0,77) scale(1,-1)">• One published case</text>
 		</g>
 	</g>
-</svg><figcaption><b>Figure 141.9</b> &nbsp;The hexapod decision in Indian practice is usually a cost decision. Chaudhary found the Taylor frame accurate but named its cost, the need for an internet connection and special radiographs as deterrents; systems built on Ilizarov rings reduce the cost of the frame. Ortho-SUV has comparative and biomechanical studies; DeftFix has FDA clearance and a single published case.<span class="fsrc">Original comparison summarising Chapter 46.</span></figcaption></figure>
+</svg><figcaption><b>Figure 141.10</b> &nbsp;The hexapod decision in Indian practice is usually a cost decision. Chaudhary found the Taylor frame accurate but named its cost, the need for an internet connection and special radiographs as deterrents; systems built on Ilizarov rings reduce the cost of the frame. Ortho-SUV has comparative and biomechanical studies; DeftFix has FDA clearance and a single published case.<span class="fsrc">Original comparison summarising Chapter 46.</span></figcaption></figure>
 <p>Further detail and evidence: Chapter 46.</p>
 <p>Caution: Confirm strut numbering against the software before the first adjustment.</p></section>
 <section id="s-141.6"><h2><span class="sn">141.6</span>Plate I6 — Hexapod Strut Adjustment Plates</h2><p>Struts are adjusted daily by the patient or family from a printed chart; colour codes and strut changes are recorded (Chapter 44).</p>
 <ol><li>Teach the chart.</li><li>Check at every visit.</li><li>Change struts when out of range.</li></ol>
-<figure id="fig-141-10"><svg class="fig" preserveAspectRatio="xMinYMin meet" viewBox="0 0 481.89 164.41" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+<figure id="fig-141-11"><svg class="fig" preserveAspectRatio="xMinYMin meet" viewBox="0 0 481.89 164.41" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
 	<title>...</title>
 	<desc>...</desc>
 	<clipPath id="clip_hx_strut">
@@ -526,12 +564,12 @@ figure svg.fig{cursor:zoom-in}
 			<text x="334.488188976378" y="11.338582677165356" style="font-family: Sans; font-size: 4.4px;fill: rgb(75%,33%,29%); stroke:none;" transform="translate(0,22) scale(1,-1)">too long: exchange</text>
 		</g>
 	</g>
-</svg><figcaption><b>Figure 141.10</b> &nbsp;Anatomy of a hexapod strut. A threaded section provides gradual adjustment, read on a scale or collar in fractions of a millimetre; a telescopic or quick-release section allows rapid change of length for acute reduction and then locks. Joints at each end allow the strut to change angle. Each strut has a working range between its shortest and longest length; when the planned correction exceeds it, the strut is exchanged for another size, or a double-telescopic design is used.<span class="fsrc">Original schematic. Ranges and increments vary between systems; see Table 44.2.</span></figcaption></figure>
-<figure id="fig-141-11" class="anim"><video aria-label="&nbsp;Hexapod correction, animated. Angulation and translation are corrected together as six struts change length, moving the distal ring along a single path ch" src="../../anim/anim_hexapod.mp4" poster="../../anim/anim_hexapod_poster.jpg" autoplay muted loop playsinline controls preload="metadata" style="display:block;width:100%;max-width:560px;margin:0 auto;background:#fff;border-radius:6px"></video><figcaption><b>Figure 141.11</b> &nbsp;Hexapod correction, animated. Angulation and translation are corrected together as six struts change length, moving the distal ring along a single path chosen by the software.<span class="fsrc">Original 3D animation of the book&#x27;s bone and frame models; teaching example, not a patient.</span></figcaption></figure>
+</svg><figcaption><b>Figure 141.11</b> &nbsp;Anatomy of a hexapod strut. A threaded section provides gradual adjustment, read on a scale or collar in fractions of a millimetre; a telescopic or quick-release section allows rapid change of length for acute reduction and then locks. Joints at each end allow the strut to change angle. Each strut has a working range between its shortest and longest length; when the planned correction exceeds it, the strut is exchanged for another size, or a double-telescopic design is used.<span class="fsrc">Original schematic. Ranges and increments vary between systems; see Table 44.2.</span></figcaption></figure>
+<figure id="fig-141-12" class="anim"><video aria-label="&nbsp;Hexapod correction, animated. Angulation and translation are corrected together as six struts change length, moving the distal ring along a single path ch" src="../../anim/anim_hexapod.mp4" poster="../../anim/anim_hexapod_poster.jpg" autoplay muted loop playsinline controls preload="metadata" style="display:block;width:100%;max-width:560px;margin:0 auto;background:#fff;border-radius:6px"></video><figcaption><b>Figure 141.12</b> &nbsp;Hexapod correction, animated. Angulation and translation are corrected together as six struts change length, moving the distal ring along a single path chosen by the software.<span class="fsrc">Original 3D animation of the book&#x27;s bone and frame models; teaching example, not a patient.</span></figcaption></figure>
 <p>Further detail and evidence: Chapters 44, 104.</p></section>
 <section id="s-141.7"><h2><span class="sn">141.7</span>Plate I7 — Software-Based Deformity Planning</h2><p>Deformity parameters are measured on orthogonal films referenced to the chosen ring (Chapters 104 and 125).</p>
 <ol><li>True AP and lateral.</li><li>Measure from the reference.</li><li>Double-check.</li></ol>
-<figure id="fig-141-12"><svg class="fig" preserveAspectRatio="xMinYMin meet" viewBox="0 0 481.89 187.09" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+<figure id="fig-141-13"><svg class="fig" preserveAspectRatio="xMinYMin meet" viewBox="0 0 481.89 187.09" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
 	<title>...</title>
 	<desc>...</desc>
 	<clipPath id="clip_dp_workflow">
@@ -593,8 +631,8 @@ figure svg.fig{cursor:zoom-in}
 			<text x="362.8346456692914" y="85.03937007874016" style="font-family: Sans-Bold; font-size: 4.8px;fill: rgb(75%,33%,29%); stroke:none;" transform="translate(0,170) scale(1,-1)">check</text>
 		</g>
 	</g>
-</svg><figcaption><b>Figure 141.12</b> &nbsp;The digital planning workflow. Each step depends on the one before; the two checks — calibration before any distance is measured, and comparison of the simulated result with the joint orientation angles before the plan is accepted — are where most errors are caught.<span class="fsrc">Original diagram.</span></figcaption></figure>
-<figure id="fig-141-13"><svg class="fig" preserveAspectRatio="xMinYMin meet" viewBox="0 0 481.89 221.10" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+</svg><figcaption><b>Figure 141.13</b> &nbsp;The digital planning workflow. Each step depends on the one before; the two checks — calibration before any distance is measured, and comparison of the simulated result with the joint orientation angles before the plan is accepted — are where most errors are caught.<span class="fsrc">Original diagram.</span></figcaption></figure>
+<figure id="fig-141-14"><svg class="fig" preserveAspectRatio="xMinYMin meet" viewBox="0 0 481.89 221.10" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
 	<title>...</title>
 	<desc>...</desc>
 	<clipPath id="clip_dp_mounting">
@@ -654,11 +692,11 @@ figure svg.fig{cursor:zoom-in}
 			<text x="333.44371924212606" y="11.338582677165356" style="font-family: Sans-Bold; font-size: 5.6px;fill: rgb(2%,10%,20%); stroke:none;" transform="translate(0,22) scale(1,-1)">Lateral image</text>
 		</g>
 	</g>
-</svg><figcaption><b>Figure 141.13</b> &nbsp;Hexapod mounting parameters measured digitally. The origin is a point on the bone, usually at the CORA or the osteotomy; the parameters are its offsets from the centre of the reference ring in three directions, measured on calibrated anteroposterior and lateral images, together with the ring&#x27;s rotation relative to the bone. Gessmann and colleagues found uncalibrated measurements the least accurate, increasingly so as the origin moved away from the reference ring; calibrated radiographs and calibrated image-intensifier images were comparable and close to direct measurement.<span class="fsrc">Original schematic.</span></figcaption></figure>
+</svg><figcaption><b>Figure 141.14</b> &nbsp;Hexapod mounting parameters measured digitally. The origin is a point on the bone, usually at the CORA or the osteotomy; the parameters are its offsets from the centre of the reference ring in three directions, measured on calibrated anteroposterior and lateral images, together with the ring&#x27;s rotation relative to the bone. Gessmann and colleagues found uncalibrated measurements the least accurate, increasingly so as the origin moved away from the reference ring; calibrated radiographs and calibrated image-intensifier images were comparable and close to direct measurement.<span class="fsrc">Original schematic.</span></figcaption></figure>
 <p>Further detail and evidence: Chapter 34.</p></section>
 <section id="s-141.8"><h2><span class="sn">141.8</span>Plate I8 — AI-Assisted Planning Workflows</h2><p>Automated measurement tools are emerging; their accuracy must be checked against manual measurement (Chapter 105).</p>
 <ol><li>Use as a check.</li><li>Verify.</li><li>Audit.</li></ol>
-<figure id="fig-141-14"><svg class="fig" preserveAspectRatio="xMinYMin meet" viewBox="0 0 481.89 198.43" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+<figure id="fig-141-15"><svg class="fig" preserveAspectRatio="xMinYMin meet" viewBox="0 0 481.89 198.43" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
 	<title>...</title>
 	<desc>...</desc>
 	<clipPath id="clip_ai_pipeline">
@@ -710,8 +748,8 @@ figure svg.fig{cursor:zoom-in}
 			<text x="430.8661417322835" y="42.51968503937008" style="font-family: Sans; font-size: 4.8px;fill: rgb(4%,14%,27%); stroke:none;" transform="translate(0,85) scale(1,-1)">plan (Ch 30–34)</text>
 		</g>
 	</g>
-</svg><figcaption><b>Figure 141.14</b> &nbsp;How most AI alignment tools work. A neural network finds the landmarks — by segmenting each bone or by detecting key points — and conventional geometry then draws the axes and calculates the angles, exactly as a planner would. The output is a set of landmarks and numbers that the clinician reviews, corrects or rejects before any plan is built on them. The learning is in the first step; the deformity analysis is not new.<span class="fsrc">Original diagram.</span></figcaption></figure>
-<figure id="fig-141-15"><svg class="fig" preserveAspectRatio="xMinYMin meet" viewBox="0 0 481.89 141.73" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+</svg><figcaption><b>Figure 141.15</b> &nbsp;How most AI alignment tools work. A neural network finds the landmarks — by segmenting each bone or by detecting key points — and conventional geometry then draws the axes and calculates the angles, exactly as a planner would. The output is a set of landmarks and numbers that the clinician reviews, corrects or rejects before any plan is built on them. The learning is in the first step; the deformity analysis is not new.<span class="fsrc">Original diagram.</span></figcaption></figure>
+<figure id="fig-141-16"><svg class="fig" preserveAspectRatio="xMinYMin meet" viewBox="0 0 481.89 141.73" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
 	<title>...</title>
 	<desc>...</desc>
 	<clipPath id="clip_ai_checks">
@@ -769,13 +807,13 @@ figure svg.fig{cursor:zoom-in}
 			<text x="11.338582677165356" y="9.921259842519685" style="font-family: Sans; font-size: 4.9px;fill: rgb(75%,33%,29%); stroke:none;" transform="translate(0,19) scale(1,-1)">Torsion achieved only 65.6–83% of plan in models (Morasiewicz): check rotation clinically and on CT.</text>
 		</g>
 	</g>
-</svg><figcaption><b>Figure 141.15</b> &nbsp;Every link in the automated chain can add error, so the safeguards are human and radiographic. Morasiewicz found a hexapod achieved 93.7–98.9% of a planned varus correction but only 65.6–83% of a planned torsional correction. A check follows each step.<span class="fsrc">Original pathway summarising Chapter 105.</span></figcaption></figure>
+</svg><figcaption><b>Figure 141.16</b> &nbsp;Every link in the automated chain can add error, so the safeguards are human and radiographic. Morasiewicz found a hexapod achieved 93.7–98.9% of a planned varus correction but only 65.6–83% of a planned torsional correction. A check follows each step.<span class="fsrc">Original pathway summarising Chapter 105.</span></figcaption></figure>
 <p>Further detail and evidence: Chapters 35, 105.</p></section>
 <section id="s-141.9"><h2><span class="sn">141.9</span>Plate I9 — Automated CORA Calculation</h2><p>Software can locate the CORA from marked axes; the surgeon confirms it (Chapter 105).</p>
 <p>Software can locate the CORA from marked axes, but the axes are only as good as the points the surgeon marks. Confirm the result by drawing it yourself.</p>
 <ol><li>Mark the axes carefully.</li><li>Let the software find the CORA.</li><li>Confirm manually.</li><li>Plan the osteotomy level.</li><li>Record both measurements.</li></ol>
 <p>Caution: Software output is not a substitute for understanding the deformity.</p>
-<figure id="fig-141-16"><svg class="fig" preserveAspectRatio="xMinYMin meet" viewBox="0 0 481.89 204.09" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+<figure id="fig-141-17"><svg class="fig" preserveAspectRatio="xMinYMin meet" viewBox="0 0 481.89 204.09" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
 	<title>...</title>
 	<desc>...</desc>
 	<clipPath id="clip_ai_landmarks">
@@ -806,13 +844,13 @@ figure svg.fig{cursor:zoom-in}
 			<text x="367.1230541799951" y="17.007874015748033" style="font-family: Sans-Bold; font-size: 5.4px;fill: rgb(2%,10%,20%); stroke:none;" transform="translate(0,34) scale(1,-1)">C  Tibial joint-line definition</text>
 		</g>
 	</g>
-</svg><figcaption><b>Figure 141.16</b> &nbsp;Two ways a network finds landmarks. A: segmentation outlines each bone, and landmarks are derived from the outline. B: key-point detection predicts each landmark directly, usually as a probability map whose peak is the point. C: small choices matter. Jin and colleagues found that defining the tibial joint line through the medial and lateral plateau edges gave smaller automated errors than a line through the lowest plateau points.<span class="fsrc">Original schematic. Panel C after Jin and colleagues (2026).</span></figcaption></figure>
+</svg><figcaption><b>Figure 141.17</b> &nbsp;Two ways a network finds landmarks. A: segmentation outlines each bone, and landmarks are derived from the outline. B: key-point detection predicts each landmark directly, usually as a probability map whose peak is the point. C: small choices matter. Jin and colleagues found that defining the tibial joint line through the medial and lateral plateau edges gave smaller automated errors than a line through the lowest plateau points.<span class="fsrc">Original schematic. Panel C after Jin and colleagues (2026).</span></figcaption></figure>
 <p>Further detail and evidence: Chapter 35.</p></section>
 <section id="s-141.10"><h2><span class="sn">141.10</span>Plate I10 — Robotic-Assisted Frame Application</h2><p>Robotic and navigation aids for frame application are experimental (Chapter 127).</p>
 <p>Robotic and navigation aids for frame application remain experimental; their use should be audited against manual technique.</p>
 <ol><li>Know the system&#x27;s limits.</li><li>Use within a study.</li><li>Audit accuracy.</li><li>Compare with manual application.</li><li>Record complications.</li></ol>
 <p>Caution: Do not let the device replace knowledge of safe corridors.</p>
-<figure id="fig-141-17"><svg class="fig" preserveAspectRatio="xMinYMin meet" viewBox="0 0 481.89 96.38" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+<figure id="fig-141-18"><svg class="fig" preserveAspectRatio="xMinYMin meet" viewBox="0 0 481.89 96.38" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
 	<title>...</title>
 	<desc>...</desc>
 	<clipPath id="clip_fn_zhao">
@@ -837,13 +875,13 @@ figure svg.fig{cursor:zoom-in}
 			<path d="M 136.062992,11.338583 L 136.062992,68.031496 Z" style="stroke: rgb(83%,87%,89%); stroke-linecap: butt; stroke-width: 0.5;"/>
 		</g>
 	</g>
-</svg><figcaption><b>Figure 141.17</b> &nbsp;Hexapod-assisted closed nailing of femoral shaft fractures. Zhao and colleagues achieved closed reduction in all 25 patients with a mean reduction time of 9.5 minutes and 8.4 fluoroscopy exposures; all united, one after dynamisation, and results were excellent in 84%.<span class="fsrc">Original chart from values reported by Zhao and colleagues (2026).</span></figcaption></figure>
+</svg><figcaption><b>Figure 141.18</b> &nbsp;Hexapod-assisted closed nailing of femoral shaft fractures. Zhao and colleagues achieved closed reduction in all 25 patients with a mean reduction time of 9.5 minutes and 8.4 fluoroscopy exposures; all united, one after dynamisation, and results were excellent in 84%.<span class="fsrc">Original chart from values reported by Zhao and colleagues (2026).</span></figcaption></figure>
 <p>Further detail and evidence: Chapter 109.</p></section>
 <section id="s-141.11"><h2><span class="sn">141.11</span>Plate I11 — Hexapod Troubleshooting &amp; Residual Deformity</h2><p>Residual deformity is measured on new films and a residual schedule is run; binding struts or a wrong mounting parameter are the usual causes (Chapters 44 and 45).</p>
 <p>Residual deformity after a hexapod correction is common. Take new orthogonal films, recheck the mounting parameters, look for binding struts, and run a residual schedule.</p>
 <ol><li>New orthogonal films.</li><li>Recheck mounting parameters.</li><li>Check struts for binding or wrong length.</li><li>Residual schedule.</li><li>Confirm alignment before consolidation.</li></ol>
 <p>Caution: Correct residual deformity before the regenerate consolidates.</p>
-<figure id="fig-141-18"><svg class="fig" preserveAspectRatio="xMinYMin meet" viewBox="0 0 481.89 85.04" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+<figure id="fig-141-19"><svg class="fig" preserveAspectRatio="xMinYMin meet" viewBox="0 0 481.89 85.04" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
 	<title>...</title>
 	<desc>...</desc>
 	<clipPath id="clip_ma_residual">
@@ -876,7 +914,7 @@ figure svg.fig{cursor:zoom-in}
 			<text x="402.99340166707685" y="32.314960629921266" style="font-family: Sans; font-size: 4.4px;fill: rgb(23%,29%,36%); stroke:none;" transform="translate(0,64) scale(1,-1)">Lock and heal</text>
 		</g>
 	</g>
-</svg><figcaption><b>Figure 141.18</b> &nbsp;Managing residual deformity (schematic). After the planned correction, standing films are repeated; with a hexapod a residual programme is written while the regenerate is soft (Dickschas). Minor residual deformity was common — about one-third of Horn and colleagues&#x27; patients — but few needed further surgery.<span class="fsrc">Original schematic by the author; sources: Dickschas (2024) and Horn and colleagues (2017).</span></figcaption></figure>
+</svg><figcaption><b>Figure 141.19</b> &nbsp;Managing residual deformity (schematic). After the planned correction, standing films are repeated; with a hexapod a residual programme is written while the regenerate is soft (Dickschas). Minor residual deformity was common — about one-third of Horn and colleagues&#x27; patients — but few needed further surgery.<span class="fsrc">Original schematic by the author; sources: Dickschas (2024) and Horn and colleagues (2017).</span></figcaption></figure>
 <p>Further detail and evidence: Chapter 94.</p></section>
 <aside class="box teal"><img class="av" src="../../avatar/hoda_pearl.png" alt="" width="76" height="84"><h4>CLINICAL PEARLS</h4><ul><li>Accurate mounting parameters.</li><li>Orthogonal films.</li><li>Safe rate at the structure at risk.</li></ul></aside>
 <aside class="box rose"><img class="av" src="../../avatar/hoda_pitfall.png" alt="" width="76" height="84"><h4>PITFALLS AND HOW TO AVOID THEM</h4><ul><li>Wrong reference ring.</li><li>Mismeasured parameters.</li><li>Trusting software without checking films.</li></ul></aside>
@@ -919,9 +957,9 @@ figure svg.fig{cursor:zoom-in}
 <p class="tnote">Vancouver style. 7 references. This section is an operative atlas; the evidence for each construction is cited in the Volume I chapter named on its plate.</p>
 <ol class="refs"><li>Ilizarov GA. Transosseous Osteosynthesis: Theoretical and Clinical Aspects of the Regeneration and Growth of Tissue. Berlin: Springer-Verlag; 1992.</li><li>Catagni MA. Atlas for the Insertion of Transosseous Wires and Half-Pins: Ilizarov Method. Milan: Medi Surgical Video; 2003.</li><li>Solomin LN. The Basic Principles of External Skeletal Fixation Using the Ilizarov and Other Devices. 2nd ed. Milan: Springer; 2012.</li><li>Golyakhovsky V, Frankel VH. Operative Manual of Ilizarov Techniques. St Louis: Mosby; 1993.</li><li>Paley D. Principles of Deformity Correction. Berlin: Springer-Verlag; 2002.</li><li>Taylor JC. Perioperative planning for two- and three-plane deformities. Foot Ankle Clin. 2008;13(1):69-121.</li><li>Rozbruch SR, Fragomen AT, Ilizarov S. Correction of tibial deformity with use of the Ilizarov-Taylor spatial frame. J Bone Joint Surg Am. 2006;88 Suppl 4:156-74. doi:10.2106/JBJS.F.00745</li></ol>
 </section>
-<p class="srcnote">All figures are original. Figure 141.1 is a schematic, not to scale.</p>
-<section><h2>Cite this chapter</h2><div class="cite">Hoda S. <i>Atlas I — Hexapod &amp; Computer Assisted Surgery.</i> In: Ilizarov Principles &amp; Limb Reconstruction. Chapter 141. Version 1.3. November 2026. Available at: https://ilizarovprinciples.com/chapters/141-atlas-i-hexapod-computer-assisted-surgery/</div>
-<p class="tnote">ORCID 0009-0009-7148-4712 &middot; Version 1.3 &middot; chapters are revised; cite the
+<p class="srcnote">All figures are original. Figure 141.1 is a schematic, not to scale. Figure 141.9 is reproduced from Chapter 44.</p>
+<section><h2>Cite this chapter</h2><div class="cite">Hoda S. <i>Atlas I — Hexapod &amp; Computer Assisted Surgery.</i> In: Ilizarov Principles &amp; Limb Reconstruction. Chapter 141. Version 1.4. November 2026. Available at: https://ilizarovprinciples.com/chapters/141-atlas-i-hexapod-computer-assisted-surgery/</div>
+<p class="tnote">ORCID 0009-0009-7148-4712 &middot; Version 1.4 &middot; chapters are revised; cite the
 version consulted.</p></section>
 <div class="nav"><a href="../140-atlas-h-transverse-tibial-transport-regenerative-surgery/index.html">&larr; Ch 140</a><a href="../142-atlas-j-complication/index.html">Ch 142 &rarr;</a></div>
 <footer>
