@@ -33,3 +33,5 @@ privacy.html and avatar/ (avatar.js, v/, act/) stay repo-only; deploy.sh lays th
 
 ## Ch 70A merged into the book source (8 Dec 2026)
 The live-only content of Ch 70A (section "Exercises by Frame Segment", the clinic video figures in 70A.3, 70A.4 and 70A.7, and the patient-education animations) is now in content/ch70A.json as "rawfig" blocks, and Ch 70A is off tools/live_owned.txt. Please edit Ch 70A in the book source from now on, not on this page, or the next deploy will overwrite the change.
+
+9. Chapter 69A, Section 69A.4 (10 Dec 2026): Prof. Alexander V. Gubin's answers added. "Section in preparation" box replaced by a contributor box with his photo (img/people/contrib_gubin.jpg, ORCID 0000-0003-3234-8936); 69A.3 imaging sentence now MRI C0–L5 in every patient before the first lengthening; kyphosis paragraph (flexion–extension films, reclination brace, >50°, correction after 16–18 y); new paragraph on Prudnikova/Gubin 2018 sagittal balance; new gold box "Prof. Gubin's spine rules for the limb surgeon"; spine checklist imaging bullet updated; ref 74 Prudnikova OG et al. Hir Pozvonoc 2018;15(4):7-14 (74 references). Port into content/ch069a.json.
