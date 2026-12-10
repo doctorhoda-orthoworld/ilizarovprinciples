@@ -20,6 +20,8 @@
 .fm .fmnav{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 22px}
 .fm .fmnav a{border:1px solid var(--line);border-radius:999px;padding:4px 12px;text-decoration:none;font-size:.9rem}
 .fm .fmnav a.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+@media (prefers-color-scheme:dark){.fm .fmnav a.on{background:#5eead4;color:#0b1220;border-color:#5eead4;font-weight:600}}
+:root[data-theme="dark"] .fm .fmnav a.on{background:#5eead4;color:#0b1220;border-color:#5eead4;font-weight:600}
 .fm table{border-collapse:collapse;width:100%;margin:10px 0 18px}
 .fm td,.fm th{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
 .fm th{background:var(--panel)}
