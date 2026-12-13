@@ -156,3 +156,14 @@ li.toc2 .s{font-family:var(--display);font-style:italic;color:var(--muted);font-
 .hbar a.hhome.brand img{width:30px;height:30px;display:block;flex:none;border-radius:50%;background:#fff}
 .hbar a.hhome.brand:hover{background:none;opacity:.85}
 @media (max-width:420px){.hbar a.hhome.brand span{font-size:14.5px}}
+
+/* === Ad layout guard (13 Dec 2026): keep Google Auto ads from squeezing card/thumbnail grids === */
+/* Auto-placed in-page ads take a full row of their own instead of sitting beside thumbnails */
+.google-auto-placed{display:block;clear:both;width:100%!important;max-width:100%!important;margin:28px auto!important;text-align:center;overflow:hidden}
+*>.google-auto-placed{grid-column:1/-1!important;flex:0 0 100%!important;order:0}
+.google-auto-placed ins.adsbygoogle{display:block!important;margin:0 auto!important;max-width:100%!important}
+/* No ads inside a single card / thumbnail / button */
+a>.google-auto-placed,li>.google-auto-placed,button>.google-auto-placed,figure>.google-auto-placed{display:none!important}
+/* Keep wide ad iframes from causing sideways scrolling on phones */
+ins.adsbygoogle iframe{max-width:100%!important}
+html,body{overflow-x:clip}
