@@ -11,7 +11,7 @@
     function show(i){ idx=(i+list.length)%list.length; var a=list[idx]; img.src=a.href; img.alt=(a.querySelector('img')||{}).alt||''; var fc=a.closest('figure').querySelector('figcaption'); cap.textContent=(idx+1)+' / '+list.length+(fc?' · '+fc.textContent.replace(/\s*·\s*tap to enlarge/,''):''); }
     function open(g,a){ list=[].slice.call(g.querySelectorAll('a')); show(list.indexOf(a)); ov.classList.add('on'); document.body.style.overflow='hidden'; }
     function close(){ ov.classList.remove('on'); document.body.style.overflow=''; }
-    groups.forEach(function(g){ g.addEventListener('click',function(e){ var a=e.target.closest('a'); if(!a) return; e.preventDefault(); open(g,a); }); });
+    window.addEventListener('click',function(e){ if(e.button||e.metaKey||e.ctrlKey||e.shiftKey) return; var a=e.target.closest&&e.target.closest('.bslides a'); if(!a) return; e.preventDefault(); e.stopPropagation(); open(a.closest('.bslides'),a); },true);
     ov.querySelector('.slb-x').onclick=close; ov.querySelector('.slb-p').onclick=function(e){e.stopPropagation();show(idx-1)}; ov.querySelector('.slb-n').onclick=function(e){e.stopPropagation();show(idx+1)};
     img.onclick=function(e){ e.stopPropagation(); var r=img.getBoundingClientRect(); show(idx+(e.clientX<r.left+r.width/2?-1:1)); };
     ov.addEventListener('click',function(e){ if(e.target===ov) close(); });
