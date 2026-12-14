@@ -1,6 +1,6 @@
 /* Keeps Google auto ads tidy: an auto ad dropped inside a grid/flex row of thumbnails is moved
    to just after that row, full width; any auto-placed unit that turns out vertical (narrow or
-   taller than wide, e.g. 160x600 / 300x600 skyscrapers) is removed. Fixed home slots untouched. */
+   clearly taller than wide, e.g. 160x600 / 300x600 skyscrapers; square and wide ads stay) is removed. Fixed home slots untouched. */
 (function(){
   var AUTO='.google-auto-placed';
   function lay(el){return /grid|flex/.test(getComputedStyle(el).display);}
@@ -8,7 +8,7 @@
   function vertical(ad){
     var f=ad.querySelector('iframe'); if(!f) return false;
     var w=f.offsetWidth||parseInt(f.getAttribute('width')||0,10), h=f.offsetHeight||parseInt(f.getAttribute('height')||0,10);
-    return w>0 && h>0 && (h>w*0.8 || w<480);
+    return w>0 && h>0 && h>w*1.2;
   }
   function watch(ad){
     var n=0, t=setInterval(function(){
