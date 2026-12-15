@@ -40,3 +40,9 @@ The live-only content of Ch 70A (section "Exercises by Frame Segment", the clini
 11. foreword.html (10 Dec 2026, late): commit 699cb5b (n142 frames) regenerated foreword.html from an old source and WIPED items 9–10 (bold/italic Shevtsov translation, photo with author, notranslate on Russian). Restored from b3f2a4d and added: Shevtsov portrait (img/people/shevtsov_portrait.jpg), his "word for this book" (EN+RU), full title (ex-Director NMRC TO named after Ilizarov, Honored Scientist RF, Corr. Member RAS, MD, Prof, AAOS), full Kotelnikov reference (Yekaterinburg 2026, pp.5–6), Bari portrait (img/people/bari_portrait.jpg). PLEASE port these into the foreword SOURCE before any rebuild, or take foreword.html out of the build.
 
 9. **New chapter 143A, Atlas L — Clinical Cases from the Bari-Ilizarov Orthopaedic Centre, Dhaka (13 Dec 2026)**: chapters/143a-atlas-l-bari-ilizarov-case-collection/ (index.html + img/bari*.jpg, 82 de-identified images, courtesy Prof. Emeritus Md. Mofakhkharul Bari). Added to index.html quick index and release list, sitemap.xml, and a "Clinical cases · Prof. M.M. Bari" box before the footer in Ch 66, 69, 77, 84, 85, 101, 116, 117, 160, 162 and Atlases B, E, F, H. Port into the build source.
+
+## 2026-12-15 — New section: Orthopaedic Oncology & Limb Reconstruction (live HTML, no content JSON)
+- New pages: chapters/087s (section hub + topics open for faculty), 087a–087f (six chapters, 16 original SVG figures, PubMed-verified refs), 087m (Atlas M case format).
+- Ch 87: teal box linking to the section; next link → 87S. Ch 88: prev link → Atlas M.
+- index.html quick index, chapters/index.html and sitemap.xml updated.
+- Generator: /home/claude/onco/*.py (lib.py + ch_a_b, ch_c_d, ch_e_f, hub_atlas). If content JSON is later created, port these pages.
