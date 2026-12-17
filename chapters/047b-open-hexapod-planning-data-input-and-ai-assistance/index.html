@@ -318,20 +318,7 @@ figure svg.fig{cursor:zoom-in}
 </tbody></table></div>
 <p class="tnote">Calculated by the guarded calculator for the worked example (3,000 simulated plans).</p>
 <p>The whole plan — data sheet, AI reading, surgeon confirmation, calculator, the three tiers of gates with the worked example&#x27;s results, the non-negotiables and the research roadmap — is drawn on one page in Figure 47B.6, for use in teaching and in the research protocol.</p>
-<figure id="fig-47B-6"><svg class="fig" preserveAspectRatio="xMinYMin meet" viewBox="0 0 481.89 302.16" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
-	<title>...</title>
-	<desc>...</desc>
-	<clipPath id="clip_openhex_plan_v2">
-		<rect x="0" y="0" width="481.8897637795276" height="302.16377952755914"/>
-	</clipPath>
-	<g id="group" transform="scale(1,-1) translate(0,-302)" style="clip-path: url(#clip_openhex_plan_v2)">
-		<g transform="">
-			<rect x="0" y="0" width="481.8897637795276" height="302.16377952755914" style="stroke: none; stroke-linecap: butt; stroke-width: 0.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
-			<image x="0.0" y="25.51181102362205" width="481.8897637795276" height="270.9826771653544" href="../../img/fig/c5d55a9606cc4118.jpg" transform="matrix(1,0,0,-1,0,322.006299)"/>
-			<rect x="0.0" y="25.51181102362205" width="481.8897637795276" height="270.9826771653544" style="stroke: rgb(83%,87%,89%); stroke-linecap: butt; stroke-width: 0.4; fill: none; fill-rule: evenodd;"/>
-		</g>
-	</g>
-</svg><figcaption><b>Figure 47B.6</b> &nbsp;The author&#x27;s open hexapod plan on one page: the eight-step workflow from data sheet to residual loop, the three tiers of machine-checked gates with the worked example&#x27;s results, the numbers the gates produced, the sources of residual error, the non-negotiables and the research roadmap.<span class="fsrc">Original diagram by the author; concept after Ortho-SUV (Solomin) and DeftFix (Pitkar)</span></figcaption></figure></section>
+<figure id="fig-47B-6" class="withdrawn"><div style="border:1px dashed #9fb3c8;border-radius:8px;padding:14px 16px;color:#5a6b7c;font-size:14px;line-height:1.5"><b>Figure 47B.6 – withdrawn.</b> This provisional illustration has been withdrawn and is awaiting the author's own illustration. It will be replaced with original or author-supplied material.</div></figure></section>
 <section id="s-47B.9"><h2><span class="sn">47B.9</span>Demonstration: AI-Assisted X-ray Marking, Step by Step</h2><p>How would the AI step work on a film? To show it without using a patient, the worked example was turned into radiographs. The bone model, the rings, wires, half-pins, struts and a 25 mm steel calibration ball were placed in a virtual beam and the attenuation summed along each ray, giving simulated AP and lateral films of the deformity on day 0 and of the corrected limb on day 17 (a digitally reconstructed radiograph). The films were then resampled to an unknown pixel size and given noise, so that the analysis had to find the scale for itself. The analysis below is a classical image-analysis pipeline standing in for a trained AI model; it does the same jobs a model would, and fails in the same kinds of place.</p>
 <p>Step 1, the films. Step 2, calibration: the program finds the brightest round object, reads its edge on 72 radial profiles and returns 55.0 pixels for 25 mm, 0.455 mm per pixel against a true 0.446 — a 1.8% scale error that the surgeon accepts or corrects. Step 3, landmarks: the tibia is segmented row by row and a midpoint placed in each row of the diaphysis below the reference ring; rows crossed by the ring, wires or struts are rejected (red crosses), 19 of them on the AP film. Step 4, axes and CORA: a two-line breakpoint fit finds the level at which the axis bends; the AP angle is 18.8° against 18.4° in the model, and the CORA lies 99 mm below the ring against 95 mm (Figure 47B.7).</p>
 <figure id="fig-47B-7"><svg class="fig" preserveAspectRatio="xMinYMin meet" viewBox="0 0 481.89 203.95" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
