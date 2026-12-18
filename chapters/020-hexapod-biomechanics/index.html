@@ -138,7 +138,7 @@ figure svg.fig{cursor:zoom-in}
 </svg><figcaption><b>Figure 20.1</b> &nbsp;Serial and parallel manipulators. In a serial device each link carries the next, as in an arm: it is dexterous but behaves as a cantilever, and errors at each joint add up. In a parallel device six legs join two platforms directly and share the load. Every six-axis fixator is a parallel device of this kind, the Stewart–Gough platform.<span class="fsrc">Original schematic by the author; sources: Paley (2011).</span></figcaption></figure>
 <h3>Patents and the first frames</h3>
 <p>Paley traced the history of the orthopaedic hexapod through its patents. The first patent for a circular fixator with six adjustable telescopic rods was filed in France by an aeronautical engineer, Philippe Moniot, in February 1985; it was based on the Ilizarov fixator and, as far as Paley knew, was never used clinically. A Soviet patent for a six-axis device was issued to Pisler and Kostin in 1989. Neither used mathematics to drive the correction.</p>
-<p>The first to do so were the Taylor brothers of Memphis, Harold (an engineer) and Charles (an orthopaedic surgeon), who in 1994 wrote a matrix-based program to solve the equations of six-axis correction. The result was the Taylor Spatial Frame, first used clinically in 1995; the program moved from a laptop to the web in 2002. Independently, Seide and Wolter in Hamburg fitted six telescopic rods with ball joints to standard Ilizarov rings, filed their patent in 1995 and first used their Hexapod clinically in March 1996. Their rods could be adjusted to 0.1 mm. Paley also describes an eight-strut design, the Adam frame from Turkey, and copies of the Taylor frame made in several countries.</p>
+<p>The first to do so were the Taylor brothers of Memphis, Harold (an engineer) and Charles (an orthopaedic surgeon), who in 1994 wrote a matrix-based program to solve the equations of six-axis correction. The result was the Taylor Spatial Frame, first used clinically in 1995; the program moved from a laptop to the web in 2002. Independently, Seide and Wolter in Hamburg fitted six telescopic rods with ball joints to standard Ilizarov rings, filed their patent in 1995 and first used their Hexapod clinically in March 1996. Their rods could be adjusted to 0.1 mm. Other designs followed: the Eisenberg fixator in Germany, and in 2009 the Ortho-SUV frame of Utekhin and Vilensky in St Petersburg, in which only three struts attach to each ring and the remaining three attach to other struts, so that the calculation no longer depends on the size and shape of the rings. Paley also describes an eight-strut design, the Adam frame from Turkey, and copies of the Taylor frame made in several countries.</p>
 <p class="tcap"><b>Table 20.1</b> &nbsp;Milestones in six-axis external fixation</p>
 <div class="tw"><table><thead><tr>
 <th>Year</th>
@@ -151,7 +151,7 @@ figure svg.fig{cursor:zoom-in}
 <tr><td>1994–1995</td><td>Taylor Spatial Frame</td><td>First mathematically driven correction; first clinical use 1995</td></tr>
 <tr><td>1996</td><td>Hexapod of Seide and Wolter</td><td>Six rods with ball joints on Ilizarov rings; 0.1 mm adjustment</td></tr>
 <tr><td>2002</td><td>Web-based TSF software</td><td>Calculation moved from the laptop to the internet</td></tr>
-
+<tr><td>2009</td><td>Ortho-SUV frame</td><td>Three struts per ring; calculation independent of ring size and shape</td></tr>
 </tbody></table></div>
 <p class="tnote">From Paley (2011) and Seide and Wolter (1996, 1999).</p>
 <p class="pull">The computer solves the geometry; it does not choose the hinge.</p></section>
@@ -344,7 +344,7 @@ figure svg.fig{cursor:zoom-in}
 		</g>
 	</g>
 </svg><figcaption><b>Figure 20.5</b> &nbsp;Stiffness of identical four-ring Ilizarov and Taylor Spatial Frame constructs under physiological loads. The hexapod was about half as stiff axially, but nearly twice as stiff in bending and about three times as stiff in torsion. Each panel has its own scale.<span class="fsrc">Drawn from the mean values reported by Henderson and colleagues (2017), frames without bone models.</span></figcaption></figure>
-<p>Fenton and colleagues extended the comparison to a second hexapod, the TrueLok-Hex, and found both hexapods less rigid axially but more rigid in bending and torsion than Ilizarov constructs built from the same rings. In biological terms, as discussed in Chapter 17, this is a favourable profile: axial micromotion is preserved while the shear that delays healing is resisted.</p>
+<p>Fenton and colleagues extended the comparison to a second hexapod, the TrueLok-Hex, and found both hexapods less rigid axially but more rigid in bending and torsion than Ilizarov constructs built from the same rings. The Ortho-SUV frame was stiffer than the Ilizarov frame in a femoral model in one model study, both before and after dynamisation. In biological terms, as discussed in Chapter 17, this is a favourable profile: axial micromotion is preserved while the shear that delays healing is resisted.</p>
 <h3>Joint play around neutral load</h3>
 <p>Each strut ends in a joint, and joints have clearance. Henderson and colleagues measured about 0.7 mm of movement in the Taylor frame as the load changed from 10 N of tension to 10 N of compression. Fenton and colleagues attributed this &quot;toe-in&quot; laxity to the Cardan (universal) joints of the Taylor struts; the ball-and-socket joints of the TrueLok-Hex showed little. Beyond the zone of play, both frames responded to load in a similar way. The practical lesson is to load the frame slightly, by compression across the osteotomy or by the patient&#x27;s own weight, so that it works outside the slack zone.</p>
 <figure id="fig-20-6"><svg class="fig" preserveAspectRatio="xMinYMin meet" viewBox="0 0 481.89 204.09" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
@@ -383,7 +383,7 @@ figure svg.fig{cursor:zoom-in}
 <tr><td>Tan 2014</td><td>Two-ring TSF and Ilizarov frames, with and without PVC bone</td><td>Six oblique struts least stiff axially; most stiff in torsion (82 Nm/°)</td></tr>
 <tr><td>Henderson 2017</td><td>Three identical four-ring TSF and Ilizarov frames</td><td>TSF 645 vs 1269 N/mm axially; stiffer in bending and torsion; 0.72 mm play at neutral</td></tr>
 <tr><td>Fenton 2021</td><td>Four-ring TSF, TrueLok-Hex and matched Ilizarov constructs</td><td>Hexapods less stiff axially, stiffer in bending and torsion; play due to Cardan joints</td></tr>
-
+<tr><td>Model study</td><td>Ortho-SUV vs Ilizarov in femoral models</td><td>Ortho-SUV more rigid, before and after dynamisation</td></tr>
 <tr><td>Zenios 2025</td><td>Wire clamping on TSF and Ilizarov rings</td><td>TSF rings gripped 1.8 mm wires better</td></tr>
 </tbody></table></div>
 <p class="tnote">Laboratory studies; none measured healing.</p></section>
@@ -437,7 +437,7 @@ figure svg.fig{cursor:zoom-in}
 		</g>
 	</g>
 </svg><figcaption><b>Figure 20.7</b> &nbsp;Proportion of corrections that reached the planned alignment, by the number of deformity components corrected (dimensions). With one component the two systems were close; as components were added, the Ilizarov results fell steeply while the hexapod results held up until four components.<span class="fsrc">Drawn from the data of Manner and colleagues (2007): 208 corrections, 129 with the Taylor Spatial Frame and 79 with the Ilizarov ring fixator.</span></figcaption></figure>
-
+<p>A comparative study of 47 femora compared those corrected with the Ortho-SUV frame and 80 with the Ilizarov apparatus. Normal alignment was reached in 85.1% against 55.0%. For complex deformities, the time needed for correction fell from a mean of 105 days to 45, about 2.3 times shorter.</p>
 <p>Accuracy is high but not complete. Danişman and colleagues found tibial lengthening with a hexapod accurate to about 96% of the plan, but angular correction to about 85%, falling to 80% for biplanar deformities, and six of fifty-four cases needed a further program. Conteduca and colleagues found a significant difference between planned and achieved angular correction, though not linear correction, and described this as a limit of the system.</p>
 <p class="tcap"><b>Table 20.4</b> &nbsp;Clinical accuracy of hexapod correction</p>
 <div class="tw"><table><thead><tr>
@@ -447,7 +447,7 @@ figure svg.fig{cursor:zoom-in}
 </tr></thead><tbody>
 <tr><td>Seide 1999</td><td>16 tibiae; fractures, malunions, nonunions</td><td>Median residual 3.5 mm and 1° (AP); 1.5 mm and &lt;1° (lateral)</td></tr>
 <tr><td>Manner 2007</td><td>208 corrections; TSF 129, Ilizarov 79</td><td>Planned correction reached in 90.7% vs 55.7%</td></tr>
-
+<tr><td>—</td><td>127 femora; Ortho-SUV 47, Ilizarov 80</td><td>Normal alignment 85.1% vs 55.0%; complex corrections 2.3 times faster</td></tr>
 <tr><td>Danişman 2023</td><td>54 tibiae, hexapod</td><td>Lengthening accuracy about 96%; angular 80–85%; 6 reprogrammed</td></tr>
 <tr><td>Messner 2021</td><td>Children; TSF 18 frames, Orthex 25 frames</td><td>Both accurate; pin infection 40% vs 18%; fewer strut exchanges with Orthex</td></tr>
 <tr><td>Conteduca 2025</td><td>16 patients, deformity and fractures</td><td>Planned vs achieved angular correction differed significantly</td></tr>
@@ -513,7 +513,7 @@ figure svg.fig{cursor:zoom-in}
 </svg><figcaption><b>Figure 20.8</b> &nbsp;Rigidity of matched four-ring constructs: a classic Ilizarov frame with threaded rods against a Taylor Spatial Frame hexapod, frames alone under loads chosen to simulate gait. The hexapod was about half as stiff axially and two to three times stiffer in bending and torsion.<span class="fsrc">Plotted from Henderson et al., Clin Orthop Relat Res 2016 (frames tested without a bone model; values as published in the abstract). The abstract lists the bending values in the opposite order to the axial and torsional values; they are assigned here according to the authors&#x27; stated result that the hexapod was the more rigid in bending.</span></figcaption></figure>
 <p>There are practical drawbacks. Elbatrawy and Fayed found the Taylor frame easy and quick to apply, but bulkier than the Ilizarov frame and more expensive. Software depends on internet access and licensing, strut inventory must be stocked in several sizes, and every member of the team must understand the parameters. Some surgeons use the hexapod only during the operation, to make an accurate acute correction before internal fixation: French and colleagues reported seventy such corrections of the femur and tibia with nails or plates, with one undercorrection needing revision (Chapter 19).</p>
 <p>For bone transport the comparison has now been made directly. Shi and Shu reviewed 44 large tibial defects transported in a Taylor frame (25) or a classical Ilizarov frame (19): time in the frame and the external fixation index were the same, but the operation was shorter with the hexapod, the proximal tibial joint angles ended within the normal range only in the hexapod group, axial deviation of the transported segment occurred only with the classical frame, and complications overall were fewer (36% against 68%). Function did not differ. The advantage is in the control of the segment&#x27;s path, which is the problem transport most often has.</p>
-
+<aside class="box teal"><h4>THE AUTHOR&#x27;S PRACTICE</h4><ul><li>The author uses the DeftFix hexapod and has used the Ortho-SUV frame, but uses a hexapod far less often than the classical Ilizarov frame.</li><li>In his teaching slides on lengthening, hexapods are listed for shortening combined with deformity; simple lengthening is done with the Ilizarov frame or a monolateral fixator.</li><li>Hexapod modules are mounted on standard rings and fixation blocks, so each fragment is fixed by the same rules as in any Ilizarov frame.</li><li>His Ortho-SUV correction of a post-traumatic proximal femoral deformity (frontal 24°, sagittal 32–33°, 5 cm short) is shown in Chapter 96 (Figures 96.8 and 96.9).</li></ul></aside>
 <p class="tcap"><b>Table 20.6</b> &nbsp;Hexapod or hinged frame?</p>
 <div class="tw"><table><thead><tr>
 <th>Situation</th>
