@@ -55,3 +55,4 @@ The live-only content of Ch 70A (section "Exercises by Frame Segment", the clini
 - index.html: new #about-this-edition box after the masthead (AI-assisted framework, being replaced by named authors; working-draft warning; contributors responsible only for their own sections). Keep in any rebuild.
 - index.html #contributors-highlight: new "Also contributing" group of 29 cards; "eighteen countries".
 - contributors.html: added Mokhovikov (photo img/people/p_mokhovikov.jpg, supplied by him 18 Dec), Lutfi Rashid, Gril & Benulic, Alshehri, Kashoob, Hammouda, Mahajan, Mandal, Madhura Kulkarni.
+- Same day: Prof. Jayant Sharma and Dr Amar B. Soni marked "in preparation" (index, contributors); Dr Soni is now AUTHOR (not co-author) of Ch 13 on index, contributors and the Ch 13 author box. The present Ch 13 text is stated to be a working draft, not his writing.
