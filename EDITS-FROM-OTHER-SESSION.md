@@ -50,3 +50,8 @@ The live-only content of Ch 70A (section "Exercises by Frame Segment", the clini
 ## 2026-12-18 — Home page, "Our contributing faculty" cards
 - index.html #contributors-highlight: photos added (files already in img/people/) for Gubin, Rozbruch, Elsheikh, Abdelaziz, Khanfour, Salameh, Qin Sihe and Zhang Yonghong; initials circles for Rölfing (JDR) and Krkovic (MK) until they send photos. Port into the build source.
 - Same section: cards added for Prof. G.S. Kulkarni (Patron, first card) and Dr Ruta Kulkarni (after Dr Soni), both marked "in preparation"; new img/people/p_gskulkarni.jpg (crop of asami_gskulkarni.jpg), also used for the Patron entry in contributors.html.
+
+## 2026-12-18 — Edition notice and "Also contributing"
+- index.html: new #about-this-edition box after the masthead (AI-assisted framework, being replaced by named authors; working-draft warning; contributors responsible only for their own sections). Keep in any rebuild.
+- index.html #contributors-highlight: new "Also contributing" group of 29 cards; "eighteen countries".
+- contributors.html: added Mokhovikov (photo img/people/p_mokhovikov.jpg, supplied by him 18 Dec), Lutfi Rashid, Gril & Benulic, Alshehri, Kashoob, Hammouda, Mahajan, Mandal, Madhura Kulkarni.
