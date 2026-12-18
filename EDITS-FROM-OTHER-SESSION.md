@@ -46,3 +46,6 @@ The live-only content of Ch 70A (section "Exercises by Frame Segment", the clini
 - Ch 87: teal box linking to the section; next link → 87S. Ch 88: prev link → Atlas M.
 - index.html quick index, chapters/index.html and sitemap.xml updated.
 - Generator: /home/claude/onco/*.py (lib.py + ch_a_b, ch_c_d, ch_e_f, hub_atlas). If content JSON is later created, port these pages.
+
+## 2026-12-18 — Home page, "Our contributing faculty" cards
+- index.html #contributors-highlight: photos added (files already in img/people/) for Gubin, Rozbruch, Elsheikh, Abdelaziz, Khanfour, Salameh, Qin Sihe and Zhang Yonghong; initials circles for Rölfing (JDR) and Krkovic (MK) until they send photos. Port into the build source.
