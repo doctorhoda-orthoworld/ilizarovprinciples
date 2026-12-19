@@ -528,6 +528,6 @@ window.addEventListener('hashchange',route);
 if(/^ch\d{3}[a-z]?$/.test((location.hash||'').slice(1)))route();
 })();</script>
 <script defer src="autoplay.js?v=1"></script>
-<script>(function(){try{fetch((document.querySelector('base')?'':'')+'subs.json?x='+Date.now()).then(function(r){return r.json()}).then(function(d){if(!d||!d.count)return;var n=d.count.toLocaleString('en-IN');document.querySelectorAll('.subcount').forEach(function(e){e.textContent=n+(d.count==1?' reader has':' readers have')+' subscribed';e.hidden=false;});}).catch(function(){});}catch(e){}})();</script>
+<script>(function(){try{fetch((document.querySelector('base')?'':'')+'subs.json?x='+Date.now()).then(function(r){return r.json()}).then(function(d){if(!d)return;var c=+d.count||0,n=c.toLocaleString('en-IN');document.querySelectorAll('.subcount').forEach(function(e){e.textContent=c?n+(c==1?' reader has':' readers have')+' subscribed':'Subscribers: 0 — be the first';e.hidden=false;});}).catch(function(){});}catch(e){}})();</script>
 </body>
 </html>
