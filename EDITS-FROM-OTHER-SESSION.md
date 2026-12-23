@@ -56,3 +56,9 @@ The live-only content of Ch 70A (section "Exercises by Frame Segment", the clini
 - index.html #contributors-highlight: new "Also contributing" group of 29 cards; "eighteen countries".
 - contributors.html: added Mokhovikov (photo img/people/p_mokhovikov.jpg, supplied by him 18 Dec), Lutfi Rashid, Gril & Benulic, Alshehri, Kashoob, Hammouda, Mahajan, Mandal, Madhura Kulkarni.
 - Same day: Prof. Jayant Sharma and Dr Amar B. Soni marked "in preparation" (index, contributors); Dr Soni is now AUTHOR (not co-author) of Ch 13 on index, contributors and the Ch 13 author box. The present Ch 13 text is stated to be a working draft, not his writing.
+
+## 2026-12-23 — Genij Ortopedii evidence added to 58 chapters (live HTML, branch genij-ortopedii-evidence)
+- Each chapter's "Evidence Update" section has a new sub-heading "Evidence from the Kurgan journal Genij Ortopedii" (id="go-kurgan"): findings in the author's own words, an optional teal box, and a "Change, 23 December 2026" line. Ch 161 had no Evidence Update section, so one was added before References.
+- New references appended to each chapter's list (Vancouver; DOIs checked against the journal's own article pages; pre-2015 papers cited by journal URL, "[in Russian]"). The "Vancouver style. N references." count line was updated.
+- Data and idempotent inserter: tools/genij/go_content.py (text per chapter), tools/genij/go_refs.py (references), tools/genij/go_apply.py (skips chapters already carrying id="go-kurgan"; set ROOT before running). PORT INTO THE BOOK SOURCE before any rebuild, or re-run go_apply.py after it.
+- Prof. Solomin's and Prof. Kirienko's papers were left out on purpose.
