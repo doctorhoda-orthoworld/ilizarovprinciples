@@ -62,3 +62,4 @@ The live-only content of Ch 70A (section "Exercises by Frame Segment", the clini
 - New references appended to each chapter's list (Vancouver; DOIs checked against the journal's own article pages; pre-2015 papers cited by journal URL, "[in Russian]"). The "Vancouver style. N references." count line was updated.
 - Data and idempotent inserter: tools/genij/go_content.py (text per chapter), tools/genij/go_refs.py (references), tools/genij/go_apply.py (skips chapters already carrying id="go-kurgan"; set ROOT before running). PORT INTO THE BOOK SOURCE before any rebuild, or re-run go_apply.py after it.
 - Prof. Solomin's and Prof. Kirienko's papers were left out on purpose.
+- Same day: ten original SVG diagrams (id="go-fig", one per chapter) added after the Genij Ortopedii bullets in Ch 11, 66, 79, 81A, 82C, 85, 101, 106, 155, 162. Generator: tools/genij/figlib.py + figs.py; inserter tools/genij/insert_figs.py (idempotent). Port with the rest.
