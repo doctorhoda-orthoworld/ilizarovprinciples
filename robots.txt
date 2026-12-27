@@ -3,3 +3,5 @@ Allow: /
 Disallow: /preview/
 
 Sitemap: https://ilizarovprinciples.com/sitemap.xml
+User-agent: *
+Disallow: /review/
