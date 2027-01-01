@@ -1,0 +1,236 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:07.450
+Good morning, respected chairpersons and dear friends. We move on from the LRS to a different topic: six axes.
+
+00:00:07.500 --> 00:00:14.450
+I will briefly touch upon the Smart TSF, the newer version of the old Taylor Spatial Frame, and the TL-Hex fixator.
+
+00:00:14.500 --> 00:00:18.450
+Greetings from the land of Uttarakhand. This is where I work.
+
+00:00:18.500 --> 00:00:30.450
+Limb reconstruction is an evolving art: from Prof. Ilizarov's discovery of the tension-stress effect in the 1950s to today's hexapod systems.
+
+00:00:30.500 --> 00:00:40.450
+The first hexapod device was the Gough-Stewart platform, used in tyre testing and later in aircraft simulators.
+
+00:00:40.500 --> 00:00:51.450
+The first hexapod in orthopaedics was the Ilizarov hexapod system in Germany in 1995. It was mechanical and used no software.
+
+00:00:51.500 --> 00:01:04.450
+Two gentlemen, John Charles Taylor and his brother Harold Taylor, patented the first computer-assisted hexapod for deformity correction.
+
+00:01:05.500 --> 00:01:09.450
+In six-axis work there are some terms you need to know.
+
+00:01:09.500 --> 00:01:17.450
+One fragment is fixed: the reference fragment. The other is mobile: the moving fragment.
+
+00:01:17.500 --> 00:01:24.450
+The most distal point of the fixed fragment is the origin. The uppermost point of the moving fragment is the corresponding point.
+
+00:01:24.500 --> 00:01:33.450
+You tell the software where these two points lie in space: angulation and translation on the AP view,
+
+00:01:33.500 --> 00:01:39.450
+angulation and translation on the lateral view, and translation and rotation on the axial view.
+
+00:01:39.500 --> 00:01:49.450
+From these the computer sets up a grid perpendicular to your reference fragment. Hence its importance.
+
+00:01:49.500 --> 00:01:57.450
+So align your ring exactly perpendicular to the reference fragment, to avoid needless changes in the mounting parameters.
+
+00:01:57.500 --> 00:02:00.450
+This kind of configuration should be avoided.
+
+00:02:00.500 --> 00:02:13.450
+How do we get this perpendicular X-ray? This ring is oblique. Tilt it a little and you get a true bird's-eye view.
+
+00:02:13.500 --> 00:02:26.450
+One practical method is the silhouette technique: the X-ray machine casts its shadow on the ring, as in this example.
+
+00:02:27.500 --> 00:02:39.450
+A better technique, I feel, is a spirit level mounted on the proximal or reference fragment, to get the ring as you want it.
+
+00:02:39.500 --> 00:02:46.450
+The computer can then build its grid. This was published in Injury by Prof. Hemant Sharma and his team.
+
+00:02:46.500 --> 00:02:51.450
+Next, the computer wants to know the geometric centre of the ring.
+
+00:02:51.500 --> 00:02:58.450
+Systems such as TL-Hex have ring markers. In the intersection method, one line runs along the ring,
+
+00:02:58.500 --> 00:03:05.450
+and the second joins the tips of the upper and lower markers. Where they cross is the centre of the ring.
+
+00:03:05.500 --> 00:03:18.450
+My own preference is to use two metal hexagonal sockets and superimpose their shadows to find the centre.
+
+00:03:21.500 --> 00:03:33.450
+Now the TrueLok hexapod system, marketed by Orthofix of Italy. It has aluminium rings with a detachable 3/8 portion.
+
+00:03:33.500 --> 00:03:43.450
+There is a foot ring with a radiolucent arch, a U-ring and an extension clamp, put together like this.
+
+00:03:43.500 --> 00:03:51.450
+The strut has a ball and socket at the top, a knob with a scale for gradual adjustment, and a part for fast adjustment.
+
+00:03:51.500 --> 00:04:02.450
+It is fixed with hexagonal set screws. The struts sit outside the ring and do not use up any of its holes.
+
+00:04:02.500 --> 00:04:12.450
+There are extra features: the rocker rail for foot and ankle deformities, and a dynamisation unit,
+
+00:04:12.500 --> 00:04:20.450
+which allows perhaps two to three millimetres of dynamisation. There is also a magnification marker.
+
+00:04:20.500 --> 00:04:29.450
+Now quickly through the software. It first asks where the reference fragment is: proximal or distal.
+
+00:04:29.500 --> 00:04:38.450
+Then comes a module called Hex-Ray, which joins the planning with the X-ray you have just taken.
+
+00:04:38.500 --> 00:04:51.450
+The first step is calibration, which I will skip through. Next you mark the osteotomy on the AP and lateral views.
+
+00:04:55.500 --> 00:05:04.450
+The software creates two "trees". Align them with the reference and the moving fragment,
+
+00:05:04.500 --> 00:05:15.450
+using the mid-diaphyseal line or the joint line tool.
+
+00:05:15.500 --> 00:05:22.450
+You get an apex, and you can keep adjusting until it lies where you want it.
+
+00:05:22.500 --> 00:05:30.450
+My apex was too high and I wanted it lower, so you can always go back a page and adjust.
+
+00:05:30.500 --> 00:05:39.450
+The software now performs the osteotomy and lets you align the rings with their X-ray shadow.
+
+00:05:39.500 --> 00:05:51.450
+Please notice that it allows you to drag. If you did not get a true orthogonal X-ray, you can still manage:
+
+00:05:51.500 --> 00:06:01.450
+tilt the ring and superimpose it exactly on the X-ray. This is a unique feature of this software.
+
+00:06:01.500 --> 00:06:07.450
+The software then recreates the deformity and shows a simulation after correction.
+
+00:06:07.500 --> 00:06:13.450
+All the mounting parameters are calculated automatically. You do not have to enter them.
+
+00:06:13.500 --> 00:06:19.450
+The rest is standard: it makes a chart and a prescription, which can be handed to the patient.
+
+00:06:19.500 --> 00:06:26.450
+This is a distal femur we did on a sawbone, and this is the correction you can achieve.
+
+00:06:26.500 --> 00:06:36.450
+Now the Taylor Spatial Frame, with its black aluminium rings. On top is the old ring; below is the new ring with 14 holes and the master tab.
+
+00:06:36.500 --> 00:06:44.450
+There is a half foot ring, a full foot ring, and a U-ring used in the foot and ankle for the butt construct.
+
+00:06:44.500 --> 00:06:52.450
+This is an old strut, the FastFx system, with a magnification ball and the clamps that mark the ring centre.
+
+00:06:52.500 --> 00:06:58.450
+The old system is no longer made. The new hardware is the Smart TSF.
+
+00:06:58.500 --> 00:07:08.450
+The rings now take a custom mount as well as the standard mount, so the struts can sit this far from the master tab.
+
+00:07:08.500 --> 00:07:16.450
+The struts have changed too: instead of one millimetre once a day, you can have 0.25 mm four times a day.
+
+00:07:16.500 --> 00:07:19.450
+Colour-coded bands make them patient-friendly.
+
+00:07:19.500 --> 00:07:28.450
+The most important feature is the beacon: an X-ray magnification marker with metal spheres embedded in it.
+
+00:07:28.500 --> 00:07:34.450
+The beacon is mounted on the reference fragment and an X-ray is taken.
+
+00:07:34.500 --> 00:07:46.450
+From its position the software calculates the mounting parameters and the calibration by itself. You enter nothing.
+
+00:07:46.500 --> 00:07:54.450
+There are Z-plates to avoid crowding of the struts, and dynamisation washers on the reference ring.
+
+00:07:54.500 --> 00:08:07.450
+This is the software. I will show you the important features.
+
+00:08:07.500 --> 00:08:15.450
+Enter the ring parameters and choose a custom or a standard mount. The software then draws the rings in 3D.
+
+00:08:15.500 --> 00:08:22.450
+In the rings-first method, where the frame is built beforehand, your frame should look like this.
+
+00:08:22.500 --> 00:08:31.450
+The software has its own calibration tools. You can plan with the SuperDot method, which is nothing but the CORA.
+
+00:08:31.500 --> 00:08:36.450
+Place the CORA at the apex and rotate the moving fragment around it.
+
+00:08:36.500 --> 00:08:49.450
+What you do with Bone Ninja or PACS software is built in. You need no separate software to plan the deformity.
+
+00:08:52.500 --> 00:09:01.450
+It can also tilt the rings. Without a perpendicular X-ray you can still get away with it.
+
+00:09:01.500 --> 00:09:11.450
+Once you finalise this, the software calculates the mounting parameters. The remaining steps are standard.
+
+00:09:11.500 --> 00:09:20.450
+You enter the structure at risk. It builds a 3D model of the deformity and the rings, which you can rotate.
+
+00:09:20.500 --> 00:09:33.450
+You can simulate the correction and see the deformity before and after, in all three views.
+
+00:09:37.500 --> 00:09:49.450
+If you prefer the manual method, you can still measure the mounting parameters on PACS and enter them yourself.
+
+00:09:49.500 --> 00:09:57.450
+This is the case I just showed: an ankle equinocavovarus deformity, and the correction we could achieve.
+
+00:09:57.500 --> 00:10:01.450
+He also had a varum deformity of the femur. We corrected the femur acutely,
+
+00:10:01.500 --> 00:10:08.450
+then corrected the foot and ankle gradually, for a reasonable alignment.
+
+00:10:08.500 --> 00:10:17.450
+There are only subtle differences between the two. The Smart TSF has some extra features for planning the osteotomy.
+
+00:10:17.500 --> 00:10:21.450
+Otherwise their features are fairly comparable.
+
+00:10:21.500 --> 00:10:29.450
+This is the future of deformity correction: the OrthoSpin system from Israel, with fully automated struts.
+
+00:10:29.500 --> 00:10:39.450
+The patient does nothing himself. A smart control box on the ring moves the struts
+
+00:10:39.500 --> 00:10:48.450
+and sends real-time feedback to the patient and the surgeon, even in another country.
+
+00:10:48.500 --> 00:10:56.450
+OrthoSpin has been taken over by DePuy and is now marketed with the MAXFRAME.
+
+00:10:56.500 --> 00:11:01.450
+It is a completely automatic system, with no need for manual adjustment.
+
+00:11:01.500 --> 00:11:12.450
+In a nutshell, hexapod systems need meticulous planning before, during and after surgery. Know the hardware and the software.
+
+00:11:12.500 --> 00:11:20.450
+Under-correction is common, so do not be disturbed. You can run a second program without going back to theatre.
+
+00:11:20.500 --> 00:11:27.950
+Check the progress every week, because things may not go to plan. Be ready for surprises. Thank you very much.
+
